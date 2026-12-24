@@ -1,0 +1,170 @@
+{
+"howard2017mobilenets": {
+"bib": "@article{howard2017mobilenets,\n  author = {Andrew Howard and Menglong Zhu and Bo Chen and Dmitry Kalenichenko and Weijun Wang and Tobias Weyand and Marco Andreetto and Hartwig Adam},\n  title = {{MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications}},\n  year = {2017},\n  doi = {10.48550/arxiv.1704.04861},\n  journal = {arXiv (Cornell University)}\n}\n",
+"row": [
+"howard2017mobilenets",
+"VERIFIED",
+"OpenAlex",
+"https://doi.org/10.48550/arxiv.1704.04861",
+"MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+"arXiv (Cornell University) 2017",
+"1.00"
+]
+},
+"tan2021efficientnetv2": {
+"bib": "@article{tan2021efficientnetv2,\n  author = {Mingxing Tan and Quoc Viet Le},\n  title = {{EfficientNetV2: Smaller Models and Faster Training}},\n  year = {2021},\n  doi = {10.48550/arxiv.2104.00298},\n  journal = {arXiv (Cornell University)},\n  pages = {10096--10106}\n}\n",
+"row": [
+"tan2021efficientnetv2",
+"VERIFIED",
+"OpenAlex",
+"https://doi.org/10.48550/arxiv.2104.00298",
+"EfficientNetV2: Smaller Models and Faster Training",
+"arXiv (Cornell University) 2021",
+"1.00"
+]
+},
+"ramachandran2017swish": {
+"bib": "@article{ramachandran2017swish,\n  author = {Prajit Ramachandran and Barret Zoph and Quoc Viet Le},\n  title = {{Searching for Activation Functions}},\n  year = {2017},\n  doi = {10.48550/arxiv.1710.05941},\n  journal = {arXiv (Cornell University)}\n}\n",
+"row": [
+"ramachandran2017swish",
+"VERIFIED",
+"OpenAlex",
+"https://doi.org/10.48550/arxiv.1710.05941",
+"Searching for Activation Functions",
+"arXiv (Cornell University) 2017",
+"1.00"
+]
+},
+"sheng2018quantfriendly": {
+"bib": "@inproceedings{sheng2018quantfriendly,\n  author = {Sheng, Tao and Feng, Chen and Zhuo, Shaojie and Zhang, Xiaopeng and Shen, Liang and Aleksic, Mickey},\n  title = {{A Quantization-Friendly Separable Convolution for MobileNets}},\n  year = {2018},\n  doi = {10.1109/emc2.2018.00011},\n  booktitle = {2018 1st Workshop on Energy Efficient Machine Learning and Cognitive Computing for Embedded Applications (EMC2)},\n  pages = {14--18},\n  publisher = {IEEE}\n}\n",
+"row": [
+"sheng2018quantfriendly",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/emc2.2018.00011",
+"A Quantization-Friendly Separable Convolution for MobileNets",
+"2018 1st Workshop on Energy Efficient Machine Learning and Cognitive Computing for Embedded Applications (EMC2) 2018",
+"1.00"
+]
+},
+"nagel2019datafree": {
+"bib": "@inproceedings{nagel2019datafree,\n  author = {Nagel, Markus and Baalen, Mart Van and Blankevoort, Tijmen and Welling, Max},\n  title = {{Data-Free Quantization Through Weight Equalization and Bias Correction}},\n  year = {2019},\n  doi = {10.1109/iccv.2019.00141},\n  booktitle = {2019 IEEE/CVF International Conference on Computer Vision (ICCV)},\n  pages = {1325--1334},\n  publisher = {IEEE}\n}\n",
+"row": [
+"nagel2019datafree",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/iccv.2019.00141",
+"Data-Free Quantization Through Weight Equalization and Bias Correction",
+"2019 IEEE/CVF International Conference on Computer Vision (ICCV) 2019",
+"1.00"
+]
+},
+"gholami2022survey": {
+"bib": "@incollection{gholami2022survey,\n  author = {Gholami, Amir and Kim, Sehoon and Dong, Zhen and Yao, Zhewei and Mahoney, Michael W. and Keutzer, Kurt},\n  title = {{A Survey of Quantization Methods for Efficient Neural Network Inference}},\n  year = {2022},\n  doi = {10.1201/9781003162810-13},\n  booktitle = {Low-Power Computer Vision},\n  pages = {291--326},\n  publisher = {Chapman and Hall/CRC}\n}\n",
+"row": [
+"gholami2022survey",
+"VERIFIED",
+"OpenAlex match -> Crossref DOI record",
+"https://doi.org/10.1201/9781003162810-13",
+"A Survey of Quantization Methods for Efficient Neural Network Inference",
+"Low-Power Computer Vision 2022",
+"1.00"
+]
+},
+"selvaraju2017gradcam": {
+"bib": "@inproceedings{selvaraju2017gradcam,\n  author = {Selvaraju, Ramprasaath R. and Cogswell, Michael and Das, Abhishek and Vedantam, Ramakrishna and Parikh, Devi and Batra, Dhruv},\n  title = {{Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization}},\n  year = {2017},\n  doi = {10.1109/iccv.2017.74},\n  booktitle = {2017 IEEE International Conference on Computer Vision (ICCV)},\n  pages = {618--626},\n  publisher = {IEEE}\n}\n",
+"row": [
+"selvaraju2017gradcam",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/iccv.2017.74",
+"Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+"2017 IEEE International Conference on Computer Vision (ICCV) 2017",
+"1.00"
+]
+},
+"adebayo2018sanity": {
+"bib": "@article{adebayo2018sanity,\n  author = {Julius Adebayo and Justin Gilmer and Michael Muelly and Ian Goodfellow and Moritz Hardt and Been Kim},\n  title = {{Sanity Checks for Saliency Maps}},\n  year = {2018},\n  doi = {10.48550/arxiv.1810.03292},\n  journal = {arXiv (Cornell University)},\n  volume = {31},\n  pages = {9505--9515}\n}\n",
+"row": [
+"adebayo2018sanity",
+"VERIFIED",
+"OpenAlex",
+"https://doi.org/10.48550/arxiv.1810.03292",
+"Sanity Checks for Saliency Maps",
+"arXiv (Cornell University) 2018",
+"1.00"
+]
+},
+"geirhos2020shortcut": {
+"bib": "@article{geirhos2020shortcut,\n  author = {Geirhos, Robert and Jacobsen, J\u00f6rn-Henrik and Michaelis, Claudio and Zemel, Richard and Brendel, Wieland and Bethge, Matthias and Wichmann, Felix A.},\n  title = {{Shortcut learning in deep neural networks}},\n  year = {2020},\n  doi = {10.1038/s42256-020-00257-z},\n  journal = {Nature Machine Intelligence},\n  volume = {2},\n  number = {11},\n  pages = {665--673}\n}\n",
+"row": [
+"geirhos2020shortcut",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1038/s42256-020-00257-z",
+"Shortcut learning in deep neural networks",
+"Nature Machine Intelligence 2020",
+"1.00"
+]
+},
+"raghu2019transfusion": {
+"bib": "@article{raghu2019transfusion,\n  author = {Maithra Raghu and Chiyuan Zhang and Jon M. Kleinberg and Samy Bengio},\n  title = {{Transfusion: Understanding Transfer Learning for Medical Imaging}},\n  year = {2019},\n  doi = {10.48550/arxiv.1902.07208},\n  journal = {arXiv (Cornell University)}\n}\n",
+"row": [
+"raghu2019transfusion",
+"VERIFIED",
+"OpenAlex",
+"https://doi.org/10.48550/arxiv.1902.07208",
+"Transfusion: Understanding Transfer Learning for Medical Imaging",
+"arXiv (Cornell University) 2019",
+"1.00"
+]
+},
+"kornblith2019transfer": {
+"bib": "@inproceedings{kornblith2019transfer,\n  author = {Kornblith, Simon and Shlens, Jonathon and Le, Quoc V.},\n  title = {{Do Better ImageNet Models Transfer Better?}},\n  year = {2019},\n  doi = {10.1109/cvpr.2019.00277},\n  booktitle = {2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages = {2656--2666},\n  publisher = {IEEE}\n}\n",
+"row": [
+"kornblith2019transfer",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/cvpr.2019.00277",
+"Do Better ImageNet Models Transfer Better?",
+"2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2019",
+"1.00"
+]
+},
+"buda2018imbalance": {
+"bib": "@article{buda2018imbalance,\n  author = {Buda, Mateusz and Maki, Atsuto and Mazurowski, Maciej A.},\n  title = {{A systematic study of the class imbalance problem in convolutional neural networks}},\n  year = {2018},\n  doi = {10.1016/j.neunet.2018.07.011},\n  journal = {Neural Networks},\n  volume = {106},\n  pages = {249--259}\n}\n",
+"row": [
+"buda2018imbalance",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1016/j.neunet.2018.07.011",
+"A systematic study of the class imbalance problem in convolutional neural networks",
+"Neural Networks 2018",
+"1.00"
+]
+},
+"dodge2016quality": {
+"bib": "@inproceedings{dodge2016quality,\n  author = {Dodge, Samuel and Karam, Lina},\n  title = {{Understanding how image quality affects deep neural networks}},\n  year = {2016},\n  doi = {10.1109/qomex.2016.7498955},\n  booktitle = {2016 Eighth International Conference on Quality of Multimedia Experience (QoMEX)},\n  pages = {1--6},\n  publisher = {IEEE}\n}\n",
+"row": [
+"dodge2016quality",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/qomex.2016.7498955",
+"Understanding how image quality affects deep neural networks",
+"2016 Eighth International Conference on Quality of Multimedia Experience (QoMEX) 2016",
+"1.00"
+]
+},
+"lecun2015deep": {
+"bib": "@article{lecun2015deep,\n  author = {LeCun, Yann and Bengio, Yoshua and Hinton, Geoffrey},\n  title = {{Deep learning}},\n  year = {2015},\n  doi = {10.1038/nature14539},\n  journal = {Nature},\n  volume = {521},\n  number = {7553},\n  pages = {436--444}\n}\n",
+"row": [
+"lecun2015deep",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1038/nature14539",
+"Deep learning",
+"Nature 2015",
+"1.00"
+]
+}
+}

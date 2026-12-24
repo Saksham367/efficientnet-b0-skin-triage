@@ -1,0 +1,36 @@
+('tan2019efficientnet', 'VERIFIED', 'OpenAlex (venue per proceedings record)') EfficientNet: Rethinking Model Scaling for Convolutional Neural Networ
+('howard2019mnv3', 'VERIFIED', 'Crossref') Searching for MobileNetV3
+('sandler2018mnv2', 'VERIFIED', 'Crossref') MobileNetV2: Inverted Residuals and Linear Bottlenecks
+('he2016resnet', 'VERIFIED', 'Crossref') Deep Residual Learning for Image Recognition
+('simonyan2015vgg', 'VERIFIED', 'OpenAlex (venue per proceedings record)') Very Deep Convolutional Networks for Large-Scale Image Recognition
+('hu2018senet', 'VERIFIED', 'Crossref') Squeeze-and-Excitation Networks
+('deng2009imagenet', 'VERIFIED', 'Crossref') ImageNet: A large-scale hierarchical image database
+('jacob2018quant', 'VERIFIED', 'Crossref') Quantization and Training of Neural Networks for Efficient Integer-Ari
+('krishnamoorthi2018', 'VERIFIED', 'OpenAlex (venue per proceedings record)') Quantizing deep convolutional networks for efficient inference: A whit
+('nagel2021white', 'VERIFIED', 'OpenAlex (venue per proceedings record)') A White Paper on Neural Network Quantization
+('reddi2020mlperf', 'VERIFIED', 'Crossref') MLPerf Inference Benchmark
+('ignatov2019aibench', 'VERIFIED', 'Crossref') AI Benchmark: All About Deep Learning on Smartphones in 2019
+('guo2017calibration', 'VERIFIED', 'OpenAlex (venue per proceedings record)') On Calibration of Modern Neural Networks
+('niculescu2005', 'VERIFIED', 'Crossref') Predicting good probabilities with supervised learning
+('geifman2017selective', 'VERIFIED', 'OpenAlex (venue per proceedings record)') Selective Classification for Deep Neural Networks
+('hendrycks2019robustness', 'VERIFIED', 'OpenAlex (venue per proceedings record)') Benchmarking Neural Network Robustness to Common Corruptions and Pertu
+('esteva2017', 'VERIFIED', 'Crossref') Dermatologist-level classification of skin cancer with deep neural net
+('liu2020skin', 'VERIFIED', 'Crossref') A deep learning system for differential diagnosis of skin diseases
+('tschandl2020collab', 'VERIFIED', 'Crossref') Human–computer collaboration for skin cancer recognition
+('freeman2020apps', 'VERIFIED', 'Crossref') Algorithm based smartphone apps to assess risk of skin cancer in adult
+('ward2024scin', 'VERIFIED', 'Crossref') Creating an Empirical Dermatology Dataset Through Crowdsourcing With W
+('groh2021fitz', 'VERIFIED', 'Crossref') Evaluating Deep Neural Networks Trained on Clinical Images in Dermatol
+('daneshjou2022ddi', 'VERIFIED', 'Crossref') Disparities in dermatology AI performance on a diverse, curated clinic
+('daneshjou2022clear', 'VERIFIED', 'Crossref') Checklist for Evaluation of Image-Based Artificial Intelligence Report
+('fitzpatrick1988', 'VERIFIED', 'Crossref') The Validity and Practicality of Sun-Reactive Skin Types I Through VI
+('langan2020ad', 'VERIFIED', 'Crossref') Atopic dermatitis
+('griffiths2021psoriasis', 'VERIFIED', 'Crossref') Psoriasis
+('kapoor2023leakage', 'VERIFIED', 'Crossref') Leakage and the reproducibility crisis in machine-learning-based scien
+('varoquaux2022failures', 'VERIFIED', 'Crossref') Machine learning for medical imaging: methodological failures and reco
+('efron1979bootstrap', 'VERIFIED', 'Crossref') Bootstrap Methods: Another Look at the Jackknife
+('holm1979', 'VERIFIED', 'OpenAlex') A Simple Sequentially Rejective Multiple Test Procedure
+('pedregosa2011sklearn', 'VERIFIED', 'OpenAlex (venue per proceedings record)') Scikit-learn: Machine Learning in Python
+('paszke2019pytorch', 'VERIFIED', 'OpenAlex (venue per proceedings record)') PyTorch: An Imperative Style, High-Performance Deep Learning Library
+('loshchilov2019adamw', 'VERIFIED', 'OpenAlex (venue per proceedings record)') Decoupled Weight Decay Regularization
+('piaggio2012noninf', 'VERIFIED', 'Crossref') Reporting of Noninferiority and Equivalence Randomized Trials
+verified 35/35

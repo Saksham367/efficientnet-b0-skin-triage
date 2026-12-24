@@ -1,0 +1,281 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\emailauthor{amitit29@gmail.com}{Amit Kumar Gupta}
+\emailauthor{ruchi.garg@miet.ac.in}{Ruchi Rani Garg}
+\emailauthor{agarwalsaksham410@gmail.com}{Saksham Agarwal}
+\emailauthor{nripendranarayan.das@jaipur.manipal.edu}{Nripendra Narayan Das\corref {cor1}}
+\Newlabel{cor1}{1}
+\citation{langan2020ad,griffiths2021psoriasis}
+\citation{lecun2015deep,esteva2017,liu2020skin}
+\citation{tschandl2020collab}
+\citation{freeman2020apps}
+\def\@LN@column{1}
+\Newlabel{aff1}{a}
+\Newlabel{aff2}{b}
+\Newlabel{aff3}{c}
+\Newlabel{aff4}{d}
+\citation{tan2019efficientnet}
+\citation{sandler2018mnv2,hu2018senet,ramachandran2017swish}
+\citation{he2016resnet}
+\citation{simonyan2015vgg}
+\citation{howard2019mnv3}
+\citation{jacob2018quant,krishnamoorthi2018,nagel2021white}
+\citation{kapoor2023leakage,varoquaux2022failures}
+\citation{reddi2020mlperf,ignatov2019aibench}
+\citation{krishnamoorthi2018,sheng2018quantfriendly}
+\citation{esteva2017}
+\citation{liu2020skin}
+\citation{tschandl2020collab}
+\citation{ward2024scin}
+\citation{groh2021fitz,fitzpatrick1988}
+\citation{daneshjou2022ddi}
+\citation{daneshjou2022clear}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{2}{section.1}\protected@file@percent }
+\newlabel{sec:intro}{{1}{2}{Introduction}{section.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{Contributions}{2}{section*.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}Related work}{2}{section.2}\protected@file@percent }
+\newlabel{sec:related}{{2}{2}{Related work}{section.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Deep learning for skin-condition images}{2}{subsection.2.1}\protected@file@percent }
+\citation{howard2017mobilenets}
+\citation{sandler2018mnv2}
+\citation{hu2018senet}
+\citation{howard2019mnv3}
+\citation{tan2019efficientnet}
+\citation{tan2021efficientnetv2}
+\citation{kornblith2019transfer}
+\citation{raghu2019transfusion}
+\citation{jacob2018quant}
+\citation{krishnamoorthi2018,sheng2018quantfriendly}
+\citation{nagel2019datafree}
+\citation{nagel2021white,gholami2022survey}
+\citation{reddi2020mlperf}
+\citation{ignatov2019aibench}
+\citation{kapoor2023leakage}
+\citation{varoquaux2022failures}
+\citation{guo2017calibration,niculescu2005}
+\citation{geifman2017selective}
+\citation{dodge2016quality,hendrycks2019robustness}
+\citation{buda2018imbalance}
+\citation{geirhos2020shortcut}
+\citation{selvaraju2017gradcam,adebayo2018sanity}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Compact architectures}{3}{subsection.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Quantisation for deployment}{3}{subsection.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4}Evaluation of clinical classifiers}{3}{subsection.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3}Research gap}{3}{section.3}\protected@file@percent }
+\newlabel{sec:gap}{{3}{3}{Research gap}{section.3}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Research gaps in the evaluation of compact networks for on-device skin-disease triage.}}{3}{table.1}\protected@file@percent }
+\newlabel{tab:gap}{{1}{3}{Research gaps in the evaluation of compact networks for on-device skin-disease triage}{table.1}{}}
+\citation{ward2024scin}
+\citation{fitzpatrick1988}
+\citation{groh2021fitz}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Research questions and hypotheses}{4}{section.4}\protected@file@percent }
+\newlabel{sec:rq}{{4}{4}{Research questions and hypotheses}{section.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Hypotheses (fixed before training) and outcomes.}}{4}{table.2}\protected@file@percent }
+\newlabel{tab:hyp}{{2}{4}{Hypotheses (fixed before training) and outcomes}{table.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Dataset}{4}{section.5}\protected@file@percent }
+\newlabel{sec:data}{{5}{4}{Dataset}{section.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Data preprocessing}{4}{section.6}\protected@file@percent }
+\newlabel{sec:prep}{{6}{4}{Data preprocessing}{section.6}{}}
+\citation{guo2017calibration}
+\citation{jacob2018quant,krishnamoorthi2018}
+\citation{deng2009imagenet}
+\citation{tan2019efficientnet}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Study design: group-disjoint cross-validation with a matched training recipe, evaluation on internal, perturbed and external images, and export to ONNX with INT8 quantisation and CPU benchmarking.}}{5}{figure.1}\protected@file@percent }
+\newlabel{fig:workflow}{{1}{5}{Study design: group-disjoint cross-validation with a matched training recipe, evaluation on internal, perturbed and external images, and export to ONNX with INT8 quantisation and CPU benchmarking}{figure.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Proposed methodology}{5}{section.7}\protected@file@percent }
+\newlabel{sec:method}{{7}{5}{Proposed methodology}{section.7}{}}
+\@writefile{toc}{\contentsline {paragraph}{Triage operating point}{5}{section*.2}\protected@file@percent }
+\newlabel{eq:triage}{{1}{5}{Triage operating point}{equation.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{Calibration}{5}{section*.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Quantisation}{5}{section*.4}\protected@file@percent }
+\newlabel{eq:quant}{{2}{5}{Quantisation}{equation.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8}Model architectures}{5}{section.8}\protected@file@percent }
+\newlabel{sec:arch}{{8}{5}{Model architectures}{section.8}{}}
+\citation{howard2019mnv3}
+\citation{he2016resnet}
+\citation{simonyan2015vgg}
+\citation{ramachandran2017swish}
+\citation{loshchilov2019adamw}
+\citation{paszke2019pytorch}
+\def\@LN@column{1}
+\@writefile{loa}{\contentsline {algorithm}{\numberline {1}{\ignorespaces Matched-recipe training and leakage-safe evaluation (per outer fold $k$)}}{6}{algorithm.1}\protected@file@percent }
+\newlabel{alg:protocol}{{1}{6}{Proposed methodology}{algorithm.1}{}}
+\newlabel{eq:se}{{3}{6}{Model architectures}{equation.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9}Experimental setup}{6}{section.9}\protected@file@percent }
+\newlabel{sec:setup}{{9}{6}{Experimental setup}{section.9}{}}
+\citation{geifman2017selective}
+\citation{hendrycks2019robustness}
+\citation{efron1979bootstrap}
+\citation{holm1979}
+\citation{piaggio2012noninf}
+\citation{daneshjou2022clear}
+\def\@LN@column{1}
+\@writefile{loa}{\contentsline {algorithm}{\numberline {2}{\ignorespaces Export, INT8 post-training quantisation and CPU benchmark}}{7}{algorithm.2}\protected@file@percent }
+\newlabel{alg:deploy}{{2}{7}{Calibration}{algorithm.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10}Baseline models}{7}{section.10}\protected@file@percent }
+\newlabel{sec:baselines}{{10}{7}{Baseline models}{section.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {11}Evaluation metrics}{7}{section.11}\protected@file@percent }
+\newlabel{sec:metrics}{{11}{7}{Evaluation metrics}{section.11}{}}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {section}{\numberline {12}Results}{8}{section.12}\protected@file@percent }
+\newlabel{sec:results}{{12}{8}{Results}{section.12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {12.1}Training}{8}{subsection.12.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {12.2}Discrimination and operating points}{8}{subsection.12.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Discrimination and operating characteristics on the pooled internal test folds.}}{8}{table.3}\protected@file@percent }
+\newlabel{tab:accuracy}{{3}{8}{Discrimination and operating characteristics on the pooled internal test folds}{table.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {12.3}Deployment cost and INT8 quantisation}{8}{subsection.12.3}\protected@file@percent }
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Paired comparisons of EfficientNet-B0 with the other architectures.}}{9}{table.4}\protected@file@percent }
+\newlabel{tab:compare}{{4}{9}{Paired comparisons of EfficientNet-B0 with the other architectures}{table.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Deployment cost on a laptop CPU.}}{9}{table.5}\protected@file@percent }
+\newlabel{tab:deploy}{{5}{9}{Deployment cost on a laptop CPU}{table.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {12.4}Calibration and selective prediction}{9}{subsection.12.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Accuracy--efficiency frontier: case-level AUROC (95\% CI) against single-thread CPU latency and model size (ONNX Runtime fp32; logarithmic axes). In the size panel, EfficientNet-B0 (15.3 MB) is drawn slightly to the left of MobileNetV3-Large (16.0 MB) for legibility.}}{10}{figure.2}\protected@file@percent }
+\newlabel{fig:frontier}{{2}{10}{Accuracy--efficiency frontier: case-level AUROC (95\% CI) against single-thread CPU latency and model size (ONNX Runtime fp32; logarithmic axes). In the size panel, EfficientNet-B0 (15.3 MB) is drawn slightly to the left of MobileNetV3-Large (16.0 MB) for legibility}{figure.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces AUROC of the fp32 ONNX models and the three INT8 post-training quantisation variants (seed-0 models, five folds pooled).}}{10}{figure.3}\protected@file@percent }
+\newlabel{fig:int8}{{3}{10}{AUROC of the fp32 ONNX models and the three INT8 post-training quantisation variants (seed-0 models, five folds pooled)}{figure.3}{}}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {subsection}{\numberline {12.5}Robustness, skin type and external images}{11}{subsection.12.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Case-level AUROC under acquisition perturbations of the test images (pooled internal test folds, mean over two seeds).}}{11}{figure.4}\protected@file@percent }
+\newlabel{fig:robust}{{4}{11}{Case-level AUROC under acquisition perturbations of the test images (pooled internal test folds, mean over two seeds)}{figure.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {12.6}Variability across folds and seeds}{11}{subsection.12.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {13}Ablation study}{11}{section.13}\protected@file@percent }
+\newlabel{sec:ablation}{{13}{11}{Ablation study}{section.13}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {14}Error analysis}{11}{section.14}\protected@file@percent }
+\newlabel{sec:error}{{14}{11}{Error analysis}{section.14}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {14.1}Errors at the triage operating point}{11}{subsection.14.1}\protected@file@percent }
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Ablation of the deployment pipeline: change in pooled AUROC.}}{12}{table.6}\protected@file@percent }
+\newlabel{tab:ablation}{{6}{12}{Ablation of the deployment pipeline: change in pooled AUROC}{table.6}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Per-case error rate at the triage threshold (fraction of two seeds misclassified; mean with 95\% case-bootstrap CI). 21 cases without a skin-type label are omitted from the FST rows.}}{12}{table.7}\protected@file@percent }
+\newlabel{tab:errsub}{{7}{12}{Per-case error rate at the triage threshold (fraction of two seeds misclassified; mean with 95\% case-bootstrap CI). 21 cases without a skin-type label are omitted from the FST rows}{table.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {14.2}Agreement between architectures}{12}{subsection.14.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {14.3}What INT8 changed}{12}{subsection.14.3}\protected@file@percent }
+\citation{nagel2021white,gholami2022survey}
+\citation{selvaraju2017gradcam}
+\citation{adebayo2018sanity}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Error analysis. (a) Per-case error rate at the triage threshold by class, Fitzpatrick skin type and number of photographs (95\% case-bootstrap CI). (b) Spearman correlation of case probabilities between architectures. (c) AUROC of each fold-seed model (bar: mean).}}{13}{figure.5}\protected@file@percent }
+\newlabel{fig:error}{{5}{13}{Error analysis. (a) Per-case error rate at the triage threshold by class, Fitzpatrick skin type and number of photographs (95\% case-bootstrap CI). (b) Spearman correlation of case probabilities between architectures. (c) AUROC of each fold-seed model (bar: mean)}{figure.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {15}Explainability and quantisation mechanism}{13}{section.15}\protected@file@percent }
+\newlabel{sec:xai}{{15}{13}{Explainability and quantisation mechanism}{section.15}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {15.1}Activation ranges}{13}{subsection.15.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {15.2}Grad-CAM saliency}{13}{subsection.15.2}\protected@file@percent }
+\citation{krishnamoorthi2018,sheng2018quantfriendly}
+\citation{nagel2019datafree}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Activation-range analysis of the fold-0 models on the 64 INT8 calibration images. (a) Ratio of the maximum to the 99.99th percentile per activation site (log scale). (b) SQNR of per-tensor 8-bit MinMax fake quantisation per site; dashed line, 20~dB.}}{14}{figure.6}\protected@file@percent }
+\newlabel{fig:actrange}{{6}{14}{Activation-range analysis of the fold-0 models on the 64 INT8 calibration images. (a) Ratio of the maximum to the 99.99th percentile per activation site (log scale). (b) SQNR of per-tensor 8-bit MinMax fake quantisation per site; dashed line, 20~dB}{figure.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {16}Implementation and code analysis}{14}{section.16}\protected@file@percent }
+\newlabel{sec:code}{{16}{14}{Implementation and code analysis}{section.16}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {1}Static INT8 post-training quantisation (\texttt  {evaluation/edge\_export.py}, abridged).}{14}{lstlisting.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {17}Discussion}{14}{section.17}\protected@file@percent }
+\newlabel{sec:discussion}{{17}{14}{Discussion}{section.17}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Grad-CAM of the psoriasis logit for fold-0 psoriasis test images (seed-0 models). Top two rows: detected by all four networks; bottom two rows: largest probability differences between VGG-16 and EfficientNet-B0. $p$: predicted psoriasis probability.}}{15}{figure.7}\protected@file@percent }
+\newlabel{fig:gradcam}{{7}{15}{Grad-CAM of the psoriasis logit for fold-0 psoriasis test images (seed-0 models). Top two rows: detected by all four networks; bottom two rows: largest probability differences between VGG-16 and EfficientNet-B0. $p$: predicted psoriasis probability}{figure.7}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces Code modules and size (non-blank, non-comment Python lines).}}{16}{table.8}\protected@file@percent }
+\newlabel{tab:code}{{8}{16}{Code modules and size (non-blank, non-comment Python lines)}{table.8}{}}
+\citation{ignatov2019aibench,reddi2020mlperf}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {paragraph}{Why quantisation failed}{17}{section*.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Clinical operating points}{17}{section*.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Different architectures, different errors}{17}{section*.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Reproducibility of claims}{17}{section*.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {18}Limitations}{17}{section.18}\protected@file@percent }
+\newlabel{sec:limitations}{{18}{17}{Limitations}{section.18}{}}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {section}{\numberline {19}Conclusion}{18}{section.19}\protected@file@percent }
+\newlabel{sec:conclusion}{{19}{18}{Conclusion}{section.19}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {20}Future work}{18}{section.20}\protected@file@percent }
+\newlabel{sec:future}{{20}{18}{Future work}{section.20}{}}
+\bibstyle{elsarticle-num}
+\bibdata{references}
+\bibcite{langan2020ad}{{1}{}{{}}{{}}}
+\bibcite{griffiths2021psoriasis}{{2}{}{{}}{{}}}
+\bibcite{lecun2015deep}{{3}{}{{}}{{}}}
+\bibcite{esteva2017}{{4}{}{{}}{{}}}
+\bibcite{liu2020skin}{{5}{}{{}}{{}}}
+\bibcite{tschandl2020collab}{{6}{}{{}}{{}}}
+\bibcite{freeman2020apps}{{7}{}{{}}{{}}}
+\bibcite{tan2019efficientnet}{{8}{}{{}}{{}}}
+\def\@LN@column{1}
+\bibcite{sandler2018mnv2}{{9}{}{{}}{{}}}
+\bibcite{hu2018senet}{{10}{}{{}}{{}}}
+\bibcite{ramachandran2017swish}{{11}{}{{}}{{}}}
+\bibcite{he2016resnet}{{12}{}{{}}{{}}}
+\bibcite{simonyan2015vgg}{{13}{}{{}}{{}}}
+\bibcite{howard2019mnv3}{{14}{}{{}}{{}}}
+\bibcite{jacob2018quant}{{15}{}{{}}{{}}}
+\bibcite{krishnamoorthi2018}{{16}{}{{}}{{}}}
+\bibcite{nagel2021white}{{17}{}{{}}{{}}}
+\bibcite{kapoor2023leakage}{{18}{}{{}}{{}}}
+\bibcite{varoquaux2022failures}{{19}{}{{}}{{}}}
+\bibcite{reddi2020mlperf}{{20}{}{{}}{{}}}
+\def\@LN@column{1}
+\bibcite{ignatov2019aibench}{{21}{}{{}}{{}}}
+\bibcite{sheng2018quantfriendly}{{22}{}{{}}{{}}}
+\bibcite{ward2024scin}{{23}{}{{}}{{}}}
+\bibcite{groh2021fitz}{{24}{}{{}}{{}}}
+\bibcite{fitzpatrick1988}{{25}{}{{}}{{}}}
+\bibcite{daneshjou2022ddi}{{26}{}{{}}{{}}}
+\bibcite{daneshjou2022clear}{{27}{}{{}}{{}}}
+\bibcite{howard2017mobilenets}{{28}{}{{}}{{}}}
+\bibcite{tan2021efficientnetv2}{{29}{}{{}}{{}}}
+\def\@LN@column{1}
+\bibcite{kornblith2019transfer}{{30}{}{{}}{{}}}
+\bibcite{raghu2019transfusion}{{31}{}{{}}{{}}}
+\bibcite{nagel2019datafree}{{32}{}{{}}{{}}}
+\bibcite{gholami2022survey}{{33}{}{{}}{{}}}
+\bibcite{guo2017calibration}{{34}{}{{}}{{}}}
+\bibcite{niculescu2005}{{35}{}{{}}{{}}}
+\bibcite{geifman2017selective}{{36}{}{{}}{{}}}
+\bibcite{dodge2016quality}{{37}{}{{}}{{}}}
+\bibcite{hendrycks2019robustness}{{38}{}{{}}{{}}}
+\bibcite{buda2018imbalance}{{39}{}{{}}{{}}}
+\bibcite{geirhos2020shortcut}{{40}{}{{}}{{}}}
+\bibcite{selvaraju2017gradcam}{{41}{}{{}}{{}}}
+\bibcite{adebayo2018sanity}{{42}{}{{}}{{}}}
+\def\@LN@column{1}
+\bibcite{deng2009imagenet}{{43}{}{{}}{{}}}
+\bibcite{loshchilov2019adamw}{{44}{}{{}}{{}}}
+\bibcite{paszke2019pytorch}{{45}{}{{}}{{}}}
+\bibcite{efron1979bootstrap}{{46}{}{{}}{{}}}
+\bibcite{holm1979}{{47}{}{{}}{{}}}
+\bibcite{piaggio2012noninf}{{48}{}{{}}{{}}}
+\def\@LN@column{1}
+\@writefile{toc}{\let\numberline\tmptocnumberline}
+\@writefile{toc}{\contentsline {section}{\numberline {Appendix~A}Hyperparameters}{23}{appendix.A}\protected@file@percent }
+\newlabel{app:hp}{{Appendix~A}{23}{Hyperparameters}{appendix.A}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {A.9}{\ignorespaces Training, calibration, quantisation and benchmark settings.}}{23}{table.9}\protected@file@percent }
+\newlabel{tab:hp}{{A.9}{23}{Training, calibration, quantisation and benchmark settings}{table.9}{}}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {section}{\numberline {Appendix~B}Supplementary results}{24}{appendix.B}\protected@file@percent }
+\newlabel{app:supp}{{Appendix~B}{24}{Supplementary results}{appendix.B}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {B.10}{\ignorespaces Calibration before and after temperature scaling.}}{24}{table.10}\protected@file@percent }
+\newlabel{tab:calib}{{B.10}{24}{Calibration before and after temperature scaling}{table.10}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {B.11}{\ignorespaces INT8 post-training quantisation: accuracy of the three variants.}}{24}{table.11}\protected@file@percent }
+\newlabel{tab:int8}{{B.11}{24}{INT8 post-training quantisation: accuracy of the three variants}{table.11}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {B.12}{\ignorespaces Robustness to acquisition perturbations.}}{24}{table.12}\protected@file@percent }
+\newlabel{tab:robust}{{B.12}{24}{Robustness to acquisition perturbations}{table.12}{}}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {B.13}{\ignorespaces Performance by Fitzpatrick skin type.}}{25}{table.13}\protected@file@percent }
+\newlabel{tab:fst}{{B.13}{25}{Performance by Fitzpatrick skin type}{table.13}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {B.14}{\ignorespaces External Fitzpatrick17k psoriasis images.}}{25}{table.14}\protected@file@percent }
+\newlabel{tab:external}{{B.14}{25}{External Fitzpatrick17k psoriasis images}{table.14}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {B.15}{\ignorespaces Variability across folds and seeds, selected epochs and training time per run (integrated GPU).}}{25}{table.15}\protected@file@percent }
+\newlabel{tab:variability}{{B.15}{25}{Variability across folds and seeds, selected epochs and training time per run (integrated GPU)}{table.15}{}}
+\providecommand\NAT@force@numbers{}\NAT@force@numbers
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {B.8}{\ignorespaces Selective prediction: balanced accuracy of the retained cases as the least confident cases are referred (temperature-scaled probabilities).}}{26}{figure.8}\protected@file@percent }
+\newlabel{fig:selective}{{B.8}{26}{Selective prediction: balanced accuracy of the retained cases as the least confident cases are referred (temperature-scaled probabilities)}{figure.8}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {B.9}{\ignorespaces Inner-validation case-level AUROC per epoch for every fold-seed run.}}{26}{figure.9}\protected@file@percent }
+\newlabel{fig:training}{{B.9}{26}{Inner-validation case-level AUROC per epoch for every fold-seed run}{figure.9}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {Appendix~C}Reproduction steps}{26}{appendix.C}\protected@file@percent }
+\newlabel{app:repro}{{Appendix~C}{26}{Reproduction steps}{appendix.C}{}}
+\gdef \@abspage@last{26}

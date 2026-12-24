@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=17cm,paperheight=40cm,margin=0.4cm]{geometry}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsmath,amssymb}
+\usepackage{float}
+\pagestyle{empty}
+\begin{document}
+% Implemented in 10_CODE/evaluation/edge_export.py and evaluation/edge_benchmark.py
+\begin{algorithm}[H]
+
+\begin{algorithmic}[1]
+\Require seed-0 model $f_{a,k}$ of every architecture $a$ and fold $k$; inner-training images $\mathcal{D}_k$; test images $\mathcal{T}_k$
+\For{each $a$ and $k$}
+  \State export $f_{a,k}$ to ONNX (opset 17, fp32); pre-process graph for quantisation
+  \State $\mathcal{C} \gets$ 64 images drawn from $\mathcal{D}_k$ (seed 0) \Comment{test images never used}
+  \State static QDQ INT8 (per-channel INT8 weights, UINT8 activations) with MinMax calibration on $\mathcal{C}$ \Comment{pre-specified}
+  \State secondary variants: Percentile (99.999) calibration; dynamic quantisation
+  \State evaluate fp32 and INT8 models on $\mathcal{T}_k$; record AUROC, agreement and $|\Delta p|$
+\EndFor
+\For{each $a$ (fold 0), runtime $r \in\{$PyTorch fp32, ORT fp32, ORT INT8 static, ORT INT8 dynamic$\}$, threads $n\in\{1,4\}$}
+  \For{repetition $=1,2,3$ in random order}
+    \State fresh process: 10 warm-up and 100 timed single-image inferences on 100 test images; record median, IQR, peak memory
+  \EndFor
+\EndFor
+\State report the median over repetitions
+\end{algorithmic}
+\end{algorithm}
+
+\end{document}

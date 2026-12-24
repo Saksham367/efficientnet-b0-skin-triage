@@ -1,0 +1,66 @@
+===============================================================================
+PAPER 05 - SUBMISSION TARGETS (SCI / SCIE JOURNALS)
+===============================================================================
+Title : How much accuracy does a compact network trade for on-device speed?
+        EfficientNet-B0 versus MobileNetV3, ResNet-50 and VGG-16 for
+        eczema-psoriasis triage, with INT8 deployment on a laptop CPU
+Type  : Research paper (benchmark / deployment study, medical AI software)
+Authors: Amit Kumar Gupta, Ruchi Rani Garg, Saksham Agarwal,
+         Nripendra Narayan Das* (corresponding: nripendranarayan.das@jaipur.manipal.edu)
+Files : FINAL_PAPER_05.pdf, FINAL_PAPER_05.docx, FINAL_PAPER_05_main.tex,
+        FINAL_PAPER_05_LaTeX.zip (Overleaf-ready, elsarticle), LATEX_src/
+
+IMPORTANT: verify current indexing in the Clarivate Master Journal List
+(https://mjl.clarivate.com) and the journal's Guide for Authors, APC and word
+limits on the day of submission. Submit to ONE journal at a time.
+
+-------------------------------------------------------------------------------
+1. PRIMARY TARGET
+-------------------------------------------------------------------------------
+Computer Methods and Programs in Biomedicine (Elsevier; SCIE)
+  Why    : computing methodology and software in biomedicine, including
+           deployment and evaluation of models; the measured CPU/INT8 benchmark
+           and quantisation-failure analysis fit the scope directly.
+  Format : elsarticle LaTeX (used here) or Word; numbered references;
+           structured abstract (Background and Objective / Methods / Results /
+           Conclusions) - this manuscript: 279 words; 6 keywords.
+  Extras : Highlights (3-5 bullets, <= 85 characters each) -> 12_SUBMISSION/HIGHLIGHTS.docx
+           Cover letter -> 12_SUBMISSION/COVER_LETTER.docx
+           Title page   -> 12_SUBMISSION/TITLE_PAGE.docx
+  Portal : Elsevier Editorial Manager (link on the journal home page)
+
+-------------------------------------------------------------------------------
+2. BACKUP JOURNALS (in recommended order)
+-------------------------------------------------------------------------------
+2.1 International Journal of Medical Informatics (Elsevier; SCIE)
+    Clinical informatics and deployable decision support; elsarticle.
+2.2 Computers in Biology and Medicine (Elsevier; SCIE)
+    Medical AI methods and benchmarking; elsarticle; highlights.
+2.3 Health Informatics Journal (SAGE; SCIE; open access, APC)
+    Applied health informatics; SAGE Vancouver style.
+2.4 IEEE Journal of Biomedical and Health Informatics (IEEE; SCIE)
+    Edge/mobile health AI; IEEE double-column template, stricter novelty bar.
+2.5 Journal of Real-Time Image Processing (Springer; SCIE)
+    Efficient inference and quantisation; sn-jnl template.
+2.6 Diagnostics (MDPI; SCIE; open access, APC)
+    MDPI template; fast review.
+2.7 BMC Medical Informatics and Decision Making (BMC; SCIE; open access, APC)
+
+-------------------------------------------------------------------------------
+3. JOURNALS USED BY OTHER PAPERS IN THIS SERIES (avoid parallel submissions)
+-------------------------------------------------------------------------------
+01 J Biomed Inform | 02 Front Med | 03 J Imaging Inform Med | 04 Skin Res Technol |
+06 Med Biol Eng Comput | 07 Wireless Networks | 08 Comput Commun | 09 Telecommun Syst
+
+-------------------------------------------------------------------------------
+4. BEFORE SUBMITTING - AUTHOR ACTIONS
+-------------------------------------------------------------------------------
+[x] Authors and affiliations inserted (Gupta, Garg, Agarwal, Das*) - verify spelling
+[ ] Add ORCID iDs; confirm CRediT roles, funding and competing interests
+[ ] Confirm ethics statement with your institution
+[ ] Add repository URL/DOI for code, ONNX models and derived data
+[ ] Edit the generative-AI declaration to reflect actual use
+[ ] Disclose the SCIN cohort overlap with Papers 01, 03 and 04 in the cover letter
+[ ] Upload the CLEAR Derm checklist as supplementary material
+[ ] Suggest 3-5 reviewers without conflicts
+===============================================================================

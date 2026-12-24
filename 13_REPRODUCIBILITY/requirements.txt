@@ -1,0 +1,12 @@
+numpy==2.4.3
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.11.2
+pillow==12.3.0
+torch==2.14.1  # CPU build
+torchvision==0.29.1
+onnx==1.23.2
+onnxruntime==1.30.0
+onnxscript==0.7.2
+psutil==7.2.2

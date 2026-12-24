@@ -1,0 +1,17 @@
+% Implemented in 10_CODE/preprocessing/build_dataset.py, experiments/train.py and evaluation/evaluate.py
+\begin{algorithm}[t]
+\caption{Matched-recipe training and leakage-safe evaluation (per outer fold $k$)}
+\label{alg:protocol}
+\begin{algorithmic}[1]
+\Require SCIN cases grouped by near-duplicate photographs; outer folds $k=0,\dots,4$ with inner-training $\mathcal{D}_k$, inner-validation $\mathcal{V}_k$ and test $\mathcal{T}_k$; external set $\mathcal{E}$; perturbations $\Pi$
+\For{$k = 0,\dots,4$}
+  \For{architecture $a \in \{$EfficientNet-B0, MobileNetV3-Large, ResNet-50, VGG-16$\}$ and seed $s\in\{0,1\}$}
+    \State fine-tune $a$ on $\mathcal{D}_k$ (one recipe, class-weighted cross-entropy); early stopping on case AUROC in $\mathcal{V}_k$
+    \State fit temperature $T$ on $\mathcal{V}_k$ image logits; $\tau_k \gets$ highest threshold with $\ge 0.90$ sensitivity on $\mathcal{V}_k$ cases
+    \State store case probabilities on $\mathcal{T}_k$ for every $\pi\in\Pi$ and image probabilities on $\mathcal{E}$
+  \EndFor
+\EndFor
+\State pool test predictions over folds; AUROC, operating points at 0.5 and $\tau_k$, calibration, selective prediction
+\State paired case bootstrap ($B=2000$): EfficientNet-B0 minus each comparator, Holm-adjusted; non-inferiority vs ResNet-50 (margin 0.05)
+\end{algorithmic}
+\end{algorithm}

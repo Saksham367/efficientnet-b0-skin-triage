@@ -1,0 +1,15 @@
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lccccc@{}}
+\toprule
+Model & Sens. 0.5 & Sens. triage & Mean $p$ & Sens. 0.5, FST I--III & Sens. 0.5, FST IV--VI \\
+\midrule
+EfficientNet-B0 & 0.358 (0.299--0.421) & 0.817 (0.777--0.857) & 0.396 & 0.407 & 0.349 \\
+MobileNetV3-Large & 0.381 (0.316--0.449) & 0.888 (0.853--0.919) & 0.393 & 0.428 & 0.371 \\
+ResNet-50 & 0.521 (0.466--0.581) & 0.786 (0.732--0.837) & 0.517 & 0.603 & 0.506 \\
+VGG-16 & 0.669 (0.619--0.720) & 0.830 (0.788--0.871) & 0.641 & 0.717 & 0.671 \\
+\bottomrule
+\end{tabular*}
+
+\smallskip
+{\footnotesize Fitzpatrick17k psoriasis images (n = 104; FST I--III n = 29, IV--VI n = 69); averaged over the 10 fold-seed models; 95\% image-level bootstrap CI (1,000 resamples); mean $p$, mean predicted psoriasis probability. Eczema (2 images) could not be analysed, so specificity is not estimable externally.\par}

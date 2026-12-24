@@ -1,0 +1,87 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+\title{Supplementary Material\\[4pt]\large How much accuracy does a compact network trade for on-device speed? EfficientNet-B0 versus MobileNetV3, ResNet-50 and VGG-16 for eczema--psoriasis triage, with INT8 deployment on a laptop CPU}
+\author{[Authors]}
+\date{}
+
+\begin{document}
+\maketitle
+
+All values were generated from the raw per-run outputs by the released code (\texttt{10\_CODE/}).
+
+Abbreviations:
+\begin{itemize}
+\item BAcc, balanced accuracy;
+\item ECE, expected calibration error;
+\item FST, Fitzpatrick skin type;
+\item ORT, ONNX Runtime;
+\item TS, temperature scaling.
+\end{itemize}
+
+\section*{S1. Calibration}
+\begin{table}[H]
+\caption{Calibration before and after temperature scaling.}
+\input{tables/tableS1_calib.tex}
+\end{table}
+
+\section*{S2. INT8 quantisation variants}
+
+The pre-specified variant was static QDQ quantisation with MinMax calibration. Before any test evaluation, a smoke test on 64 training images of fold 0 showed large output changes for EfficientNet-B0: a mean absolute change of 0.24 in psoriasis probability, with 78\% agreement in the predicted class. Two diagnostics located the problem in the activations, not the weights:
+\begin{itemize}
+\item quantising only the weights (per-channel, symmetric INT8) changed the outputs by a mean of 0.014;
+\item post-SiLU activations had maxima up to 7.3 times their 99.99th percentile.
+\end{itemize}
+We therefore added the Percentile-calibrated static variant and dynamic quantisation, and we report all three.
+
+\begin{table}[H]
+\caption{Accuracy of the INT8 variants.}
+\input{tables/tableS2_int8.tex}
+\end{table}
+
+\section*{S3. Robustness}
+\begin{table}[H]
+\caption{AUROC and triage sensitivity under acquisition perturbations.}
+\input{tables/tableS3_robust.tex}
+\end{table}
+
+\section*{S4. Skin type}
+\begin{table}[H]
+\caption{Performance by Fitzpatrick skin type.}
+\input{tables/tableS4_fst.tex}
+\end{table}
+
+\section*{S5. External psoriasis images}
+\begin{table}[H]
+\caption{Sensitivity on the external Fitzpatrick17k psoriasis images.}
+\input{tables/tableS5_external.tex}
+\end{table}
+
+\section*{S6. Settings}
+\begin{table}[H]
+\caption{Fixed settings of training, evaluation and deployment.}
+\input{tables/tableS6_hparams.tex}
+\end{table}
+
+\section*{S7. Selective prediction and training curves}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{figures/figS1_selective.pdf}
+\caption{Balanced accuracy of the retained cases when the least confident cases (temperature-scaled probabilities) are referred.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/figS2_training.pdf}
+\caption{Inner-validation case-level AUROC per epoch for every fold-seed run (ten runs per architecture).}
+\end{figure}
+
+\end{document}

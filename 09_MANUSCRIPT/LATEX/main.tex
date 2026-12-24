@@ -1,0 +1,216 @@
+\documentclass[preprint,12pt]{elsarticle}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lineno}
+\usepackage{xurl}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\biboptions{sort&compress}
+\journal{Computer Methods and Programs in Biomedicine}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{How much accuracy does a compact network trade for on-device speed? EfficientNet-B0 versus MobileNetV3, ResNet-50 and VGG-16 for eczema--psoriasis triage, with INT8 deployment on a laptop CPU}
+
+\author[aff1]{[Author 1]\corref{cor1}}
+\ead{[email]}
+\author[aff1]{[Author 2]}
+\cortext[cor1]{Corresponding author.}
+\affiliation[aff1]{organization={[Affiliation]},
+            city={[City]},
+            country={[Country]}}
+
+\begin{abstract}
+\textbf{Background and Objective:} EfficientNet-B0 is widely proposed for on-device skin-disease triage, but claims of near-large-model accuracy at low cost are rarely tested under controlled conditions or after quantisation. We compared four CNNs for eczema--psoriasis triage and measured their deployment cost on a laptop CPU.
+\textbf{Methods:} EfficientNet-B0, MobileNetV3-Large, ResNet-50 and VGG-16 were fine-tuned with one recipe on 963 consumer photographs of 433 SCIN cases (65 psoriasis), using five group-disjoint folds and two seeds, and tested on 104 external Fitzpatrick17k psoriasis images. Models were exported to ONNX and quantised to INT8; latency and memory were measured on an Intel Core Ultra 9 185H CPU.
+\textbf{Results:} EfficientNet-B0 had the lowest AUROC (0.740, 95\% CI 0.679--0.799) versus 0.789--0.801 for the others and was not non-inferior to ResNet-50 (difference $-0.049$, $-0.098$ to $0.000$; margin 0.05). Single-thread fp32 latency was 12.7~ms for EfficientNet-B0, 5.7~ms for MobileNetV3-Large, 92.8~ms for ResNet-50 and 357.5~ms for VGG-16. Static INT8 post-training quantisation left VGG-16 unchanged (AUROC 0.813 vs 0.814) but reduced EfficientNet-B0 to 0.543, MobileNetV3-Large by 0.135 and ResNet-50 by 0.095; alternative calibration recovered ResNet-50 but not the compact models. At a validation-selected triage threshold, sensitivity was 0.70--0.82 at specificity 0.60--0.74. Heavy JPEG compression reduced all AUROCs to 0.54--0.62.
+\textbf{Conclusions:} For this task, EfficientNet-B0 did not retain the accuracy of larger networks, and the compact architectures were the least robust to standard INT8 quantisation. Edge claims require measured latency on named hardware and re-validation after quantisation.
+\end{abstract}
+
+\begin{keyword}
+EfficientNet \sep edge AI \sep quantisation \sep dermatology \sep psoriasis \sep model deployment
+\end{keyword}
+
+\end{frontmatter}
+
+%LATEXONLY-BEGIN
+\linenumbers
+%LATEXONLY-END
+
+\section{Introduction}\label{sec:intro}
+
+Eczema (atopic dermatitis) and psoriasis are common chronic inflammatory skin diseases whose appearance overlaps enough to make photograph-based triage useful but difficult \cite{langan2020ad,griffiths2021psoriasis}. Deep networks can classify skin conditions from clinical images \cite{esteva2017,liu2020skin} and can support clinicians in some settings \cite{tschandl2020collab}. Smartphone apps based on such models are already available, although their evidence base is weak \cite{freeman2020apps}. Running a model on the device keeps photographs local and removes the dependence on connectivity. However, it requires architectures that are small and fast enough for commodity processors.
+
+EfficientNet-B0 \cite{tan2019efficientnet} is often proposed for this role. It scales depth, width and resolution jointly and uses mobile inverted bottlenecks with squeeze-and-excitation \cite{sandler2018mnv2,hu2018senet}. Its 5.3 million parameters are a fraction of those of ResNet-50 \cite{he2016resnet} or VGG-16 \cite{simonyan2015vgg}, and MobileNetV3 \cite{howard2019mnv3} was designed explicitly for mobile latency. Post-training INT8 quantisation is the usual next step for deployment \cite{jacob2018quant,krishnamoorthi2018,nagel2021white}.
+
+Claims about such models are often made with accuracy figures from unclear splits and with latency or size values quoted rather than measured. The source draft of this study is an example: it reported 91.1\% accuracy, 97\% recall and 125~ms CPU inference for EfficientNet-B0 without data, code or a named device. Accuracy, in turn, depends on leakage-safe splitting \cite{kapoor2023leakage,varoquaux2022failures}. Deployment cost depends on the runtime, the number of threads and the hardware \cite{reddi2020mlperf,ignatov2019aibench}, and quantisation can affect compact architectures more than large ones \cite{krishnamoorthi2018,nagel2021white}.
+
+We therefore asked four questions:
+\begin{itemize}
+\item Is EfficientNet-B0 non-inferior to ResNet-50 for eczema--psoriasis triage when both are trained with the same recipe on the same leakage-safe splits?
+\item What do the four architectures actually cost on a laptop CPU?
+\item Does static INT8 post-training quantisation preserve their accuracy?
+\item How well calibrated and robust are they, across acquisition perturbations, skin types and an external dataset?
+\end{itemize}
+
+\section{Materials and methods}\label{sec:methods}
+
+\subsection{Data and splits}
+
+The development data were consumer photographs from the Skin Condition Image Network (SCIN) \cite{ward2024scin}. We included cases whose highest-weighted dermatologist label was eczema or psoriasis without a tie: 433 cases (368 eczema, 65 psoriasis) with 963 images. Cases that shared a near-duplicate image (64-bit difference hash, Hamming distance $\le4$; 39 pairs) were merged into groups (405 groups). These were assigned to five stratified, group-disjoint outer folds. Within each fold's training cases, a group-disjoint fifth formed the inner-validation set (69--71 cases), which was used for early stopping, temperature scaling and threshold selection. Every case was tested once. Dermatologist-rated Fitzpatrick skin type \cite{fitzpatrick1988} was I--III for 322 cases, IV--VI for 90 and unknown for 21. The external set comprised the Fitzpatrick17k \cite{groh2021fitz} psoriasis images that were still reachable (104 images). Only two eczema images were reachable, so externally only psoriasis sensitivity could be assessed. Images were centre-cropped and resized to $224\times224$ pixels (Fig.~\ref{fig:workflow}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_workflow.pdf}
+\caption{Study design.}\label{fig:workflow}
+\end{figure}
+
+\subsection{Models and training}
+
+EfficientNet-B0, MobileNetV3-Large, ResNet-50 and VGG-16 were initialised with ImageNet weights \cite{deng2009imagenet}, and their last layer was replaced by a two-way layer. All four were trained with one recipe (Supplementary Table~S6):
+\begin{itemize}
+\item AdamW \cite{loshchilov2019adamw} with learning rate $10^{-4}$ for pretrained layers and $10^{-3}$ for the new layer;
+\item class-weighted cross-entropy;
+\item at most 25 epochs, with early stopping on inner-validation case-level AUROC (patience 6);
+\item random resized crops, flips and $90^\circ$ rotations as augmentation.
+\end{itemize}
+Each architecture was trained twice per fold (seeds 0 and 1) on an integrated Intel Arc GPU, giving 40 runs. Case probabilities were the mean of the image probabilities.
+
+\subsection{Evaluation}
+
+The primary metric was case-level AUROC on the pooled test folds. Sensitivity, specificity and balanced accuracy were reported at two operating points:
+\begin{itemize}
+\item a probability of 0.5;
+\item a triage threshold: per fold, the highest threshold that reached at least 90\% sensitivity on the inner-validation cases.
+\end{itemize}
+Calibration was summarised by the Brier score and the expected calibration error (ECE), before and after temperature scaling fitted on validation logits \cite{guo2017calibration,niculescu2005}. For selective prediction, the least confident cases were referred at coverages of 50--100\% \cite{geifman2017selective}. Robustness was tested with seven perturbations applied to the test images \cite{hendrycks2019robustness}. Point estimates are means over the two seeds, with 95\% case-level bootstrap intervals (2,000 resamples) \cite{efron1979bootstrap}. EfficientNet-B0 was compared with each other architecture by paired bootstrap, with Holm adjustment \cite{holm1979}. Non-inferiority to ResNet-50 on AUROC was assessed with a pre-specified margin of 0.05: the lower bound of the 95\% CI of the difference had to exceed $-0.05$ \cite{piaggio2012noninf}. Reporting follows the CLEAR Derm checklist \cite{daneshjou2022clear}.
+
+\subsection{Deployment benchmark}
+
+The seed-0 model of every fold was exported to ONNX (fp32). It was then quantised with ONNX Runtime 1.30 static post-training quantisation: QDQ format, per-channel INT8 weights, UINT8 activations and MinMax calibration on 64 images from the fold's training cases. This variant was pre-specified. A smoke test on training images showed that it markedly changed the outputs of EfficientNet-B0. We therefore added two standard variants, Percentile (99.999) calibration and dynamic quantisation, and report them as secondary. Accuracy after quantisation was evaluated on the pooled test cases of all five folds.
+
+Latency and memory of the fold-0 models were measured on the laptop's CPU (Intel Core Ultra 9 185H; Windows 11; default power plan, power source not controlled). We compared PyTorch eager fp32, ONNX Runtime fp32 and ONNX Runtime INT8 (static and dynamic) at 1 and 4 intra-op threads. Each configuration ran in a fresh process: 10 warm-up and 100 timed single-image inferences on 100 different test images, with preprocessing excluded. We recorded the median, the interquartile range and the peak working set of the process. Configurations were run three times each in random order. Energy was not measured, because no reliable power instrumentation was available.
+
+\emph{Implementation.} PyTorch \cite{paszke2019pytorch}, scikit-learn \cite{pedregosa2011sklearn} and ONNX Runtime were used. A large language model (Anthropic Claude) assisted with writing code and drafting text; all analyses were executed and checked by the authors.
+
+\section{Results}\label{sec:results}
+
+\subsection{Discrimination and operating points}
+
+All 40 training runs completed (Supplementary Fig.~S2). On the pooled internal test folds (433 cases, 65 psoriasis; prevalence 0.15), EfficientNet-B0 had the lowest AUROC: 0.740 (95\% CI 0.679--0.799). The other three networks reached 0.796 (MobileNetV3-Large), 0.789 (ResNet-50) and 0.801 (VGG-16) (Table~\ref{tab:accuracy}). The AUPRC ranged from 0.347 (EfficientNet-B0) to 0.487 (VGG-16).
+
+EfficientNet-B0 was not shown to be non-inferior to ResNet-50. The AUROC difference was $-0.049$ (95\% CI $-0.098$ to $0.000$), and the lower bound lay beyond the pre-specified margin of $-0.05$ (Table~\ref{tab:compare}). Its AUROC was also lower than that of MobileNetV3-Large ($-0.056$) and VGG-16 ($-0.061$). These three differences had unadjusted 95\% CIs excluding or touching zero, but Holm-adjusted $p=0.11$ for each.
+
+At a threshold of 0.5, every network was specific but insensitive for psoriasis. Sensitivity ranged from 0.138 (MobileNetV3-Large) to 0.554 (VGG-16), and specificity from 0.882 to 0.984. The validation-selected triage threshold raised sensitivity to 0.700--0.823, at specificities of 0.595--0.736; this threshold targeted at least 0.90 sensitivity on the small validation sets. At the triage threshold, the balanced accuracy of EfficientNet-B0 (0.678) was close to those of ResNet-50 (0.699) and MobileNetV3-Large (0.713), but lower than that of VGG-16 (0.780; difference $-0.101$, $p_\mathrm{Holm}=0.002$).
+
+\begin{table*}[t]
+\caption{Discrimination and operating characteristics on the pooled internal test folds.}\label{tab:accuracy}
+\input{tables/table2_accuracy.tex}
+\end{table*}
+
+\begin{table}[t]
+\caption{Paired comparisons of EfficientNet-B0 with the other architectures.}\label{tab:compare}
+\input{tables/table4_compare.tex}
+\end{table}
+
+\subsection{Deployment cost and INT8 quantisation}
+
+With a two-class head, EfficientNet-B0 has 4.0 million parameters. The commonly quoted 5.3 million includes the 1000-class ImageNet classifier. It needs 0.38 GMACs per image, and its ONNX file is 15.3~MB. MobileNetV3-Large needs 0.22 GMACs and 16.0~MB, ResNet-50 4.1 GMACs and 89.6~MB, and VGG-16 15.5 GMACs and 512~MB (Table~\ref{tab:deploy}). On one CPU thread with ONNX Runtime (fp32), a single image took 12.7~ms with EfficientNet-B0, 5.7~ms with MobileNetV3-Large, 92.8~ms with ResNet-50 and 357.5~ms with VGG-16. With four threads the times were 5.8, 2.6, 31.8 and 168.5~ms. Fig.~\ref{fig:frontier} plots AUROC against latency and size.
+
+Static INT8 quantisation reduced the model files 3.3- to 4.0-fold, to 4.7, 4.5, 22.9 and 128.3~MB. Its effect on accuracy depended strongly on the architecture (Fig.~\ref{fig:int8}; Supplementary Table~S2):
+\begin{itemize}
+\item \emph{VGG-16} was unaffected: AUROC 0.813 vs 0.814 in fp32, and 99.1\% of cases kept the same predicted class.
+\item \emph{ResNet-50} lost 0.095 AUROC with the pre-specified MinMax calibration. Percentile calibration recovered most of this ($-0.027$; 95\% CI $-0.071$ to $0.009$).
+\item \emph{MobileNetV3-Large} lost 0.135 (MinMax), 0.093 (Percentile) and 0.084 (dynamic).
+\item \emph{EfficientNet-B0} lost 0.197 AUROC with MinMax calibration (0.740 to 0.543), and no variant restored it: 0.566 with Percentile and 0.466 with dynamic quantisation.
+\end{itemize}
+Thus the two compact architectures designed for mobile use were the ones that could not be quantised with standard post-training methods. Static INT8 also reduced single-thread latency about four-fold for ResNet-50 (92.8 to 22.8~ms) and VGG-16 (357.5 to 95.4~ms), but only modestly for EfficientNet-B0 (12.7 to 8.8~ms) and MobileNetV3-Large (5.7 to 5.1~ms). Dynamic quantisation made the compact models 3.1 and 3.5 times slower than fp32 (39.0 and 19.7~ms). ONNX Runtime fp32 was faster than PyTorch eager fp32 for every architecture and thread count. Peak process memory in fp32 was 211, 201, 373 and 1075~MB, respectively. All measurements were taken on mains power.
+
+\begin{table*}[t]
+\caption{Deployment cost on a laptop CPU.}\label{tab:deploy}
+\input{tables/table3_deploy.tex}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_frontier.pdf}
+\caption{Accuracy--efficiency frontier: case-level AUROC (95\% CI) against single-thread CPU latency and model size (ONNX Runtime fp32; logarithmic axes). In the size panel, EfficientNet-B0 (15.3 MB) is drawn slightly to the left of MobileNetV3-Large (16.0 MB) for legibility.}\label{fig:frontier}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_int8.pdf}
+\caption{AUROC of the fp32 ONNX models and the three INT8 post-training quantisation variants (seed-0 models, five folds pooled).}\label{fig:int8}
+\end{figure}
+
+\subsection{Calibration and selective prediction}
+
+Before recalibration, the ECE ranged from 0.079 (EfficientNet-B0) to 0.143 (VGG-16). Temperature scaling lowered it most for MobileNetV3-Large (0.104 to 0.032), and little for the others (Supplementary Table~S1). Abstaining on the least confident cases helped only the larger networks (Supplementary Fig.~S1). When half of the cases were referred, the balanced accuracy of the retained cases rose from 0.718 to 0.842 for VGG-16 and from 0.686 to 0.708 for ResNet-50. It fell for EfficientNet-B0 (0.618 to 0.517) and MobileNetV3-Large (0.565 to 0.500). For the compact models, the most confident cases were overwhelmingly eczema. At 50\% coverage, the psoriasis prevalence among retained cases was 0.06 (EfficientNet-B0) and 0.04 (MobileNetV3-Large), against 0.15 overall, and sensitivity on the retained psoriasis cases fell to 0.04 and 0.00.
+
+\subsection{Robustness, skin type and external images}
+
+Heavy JPEG compression (quality 10) was the most damaging perturbation for every network, reducing AUROC to 0.54--0.62 (Fig.~\ref{fig:robust}; Supplementary Table~S3). Blur with radius 2 reduced it to 0.66--0.71. Darkening and down-sampling to 112 pixels had little effect.
+
+AUROC was similar in Fitzpatrick types I--III (322 cases, 48 psoriasis) and IV--VI (90 cases, 11 psoriasis) for all networks (0.735--0.809 and 0.757--0.826; Supplementary Table~S4); the darker-skin estimates rest on 11 psoriasis cases, so the absence of a gap here does not exclude the disparities reported on other datasets \cite{daneshjou2022ddi}.
+
+On the 104 external Fitzpatrick17k psoriasis images, sensitivity at 0.5 was 0.358 for EfficientNet-B0, 0.381 for MobileNetV3-Large, 0.521 for ResNet-50 and 0.669 for VGG-16. At the triage thresholds it was 0.786--0.888 (Supplementary Table~S5). Specificity could not be estimated externally.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_robustness.pdf}
+\caption{Case-level AUROC under acquisition perturbations of the test images (pooled internal test folds, mean over two seeds).}\label{fig:robust}
+\end{figure}
+
+\section{Discussion}\label{sec:discussion}
+
+The premise of this study was that EfficientNet-B0 offers near-ResNet-50 accuracy at a fraction of the cost and is therefore the natural choice for on-device triage. Under a matched recipe and leakage-safe evaluation, the data did not support that premise for eczema--psoriasis triage. EfficientNet-B0 had the lowest AUROC of the four networks and was not shown to be non-inferior to ResNet-50. Its cost advantage disappeared at the deployment step: it was the architecture least able to survive INT8 quantisation. MobileNetV3-Large matched the larger networks in fp32 AUROC with the fewest operations, but it also lost accuracy when quantised.
+
+The quantisation result is mechanistically plausible. Both compact networks use depthwise convolutions, squeeze-and-excitation gates and smooth activations (SiLU or hard-swish). With these components, activation ranges vary widely between channels and contain outliers, so per-tensor 8-bit activations lose information. This is a known weakness of post-training quantisation, usually addressed by per-channel activation ranges, mixed precision or quantisation-aware training \cite{krishnamoorthi2018,nagel2021white,jacob2018quant}. In our smoke test, weight quantisation alone barely changed EfficientNet-B0's outputs (mean $|\Delta p|=0.014$), whereas its post-SiLU activations had maxima up to seven times their 99.99th percentile. VGG-16 uses only ReLU and dense convolutions and was unaffected. For deployment, the "small model" choice therefore does not settle the question: an fp32 MobileNetV3 may be preferable to an INT8 EfficientNet-B0, and any quantised model must be re-validated, because the shift in accuracy can be large and is not visible from size or latency figures.
+
+The operating-point results matter clinically. Class-weighted training still left all models with low sensitivity at 0.5, because psoriasis is the minority class. A threshold chosen on validation data for triage raised sensitivity to 0.70--0.82, but specificity fell to 0.60--0.74. A triage tool must make this trade-off explicitly, and the threshold must be chosen on data that represent the target population. Selective prediction did not help the compact models, because their most confident predictions were on the majority class. Abstention rules should therefore be evaluated per class, not only by overall accuracy.
+
+The source draft reported 91.1\% accuracy, 97\% recall and 125~ms latency for EfficientNet-B0. Accuracy is not informative at a prevalence of 15\% (always predicting eczema would score 85\%), and none of these figures could be reproduced. Our measured latency is specific to one laptop CPU, runtime and thread count. Latency on phones and microcontrollers will differ \cite{ignatov2019aibench,reddi2020mlperf}, and energy, which we could not measure, matters as much as time on battery-powered devices.
+
+\emph{Limitations.}
+\begin{itemize}
+\item The psoriasis class is small (65 cases; 11 in darker skin types), so confidence intervals are wide. The AUROC comparisons, although consistent, did not survive Holm adjustment.
+\item One training recipe was used for all architectures. Architecture-specific tuning, such as EfficientNet's original training schedule, might narrow the gap. We chose a common recipe to keep the comparison controlled.
+\item The deployment benchmark used one laptop CPU and ONNX Runtime. Mobile runtimes (TensorFlow Lite, Core ML, NNAPI) and quantisation-aware training were not tested.
+\item Energy was not measured.
+\item The external set contained only psoriasis images.
+\item The same SCIN cohort is used in related studies by the authors on other questions.
+\end{itemize}
+
+\section{Conclusion}\label{sec:conclusion}
+
+For eczema--psoriasis triage from consumer photographs, EfficientNet-B0 trained with a common recipe was less discriminative than MobileNetV3-Large, ResNet-50 and VGG-16 and was not shown to be non-inferior to ResNet-50. Standard INT8 post-training quantisation, the usual next step for edge deployment, reduced it to near-chance AUROC, whereas VGG-16 was unaffected. Edge-deployment claims for dermatology models should be backed by measured latency on named hardware, by evaluation after quantisation, and by operating points chosen for the clinical task.
+
+\section*{Data and code availability}
+SCIN is available from Google Research under the SCIN Data Use License; Fitzpatrick17k image links are available from its repository. Fold assignments, predictions, ONNX models and all result files will be available at \url{https://github.com/Saksham367/efficientnet-b0-skin-triage}.
+
+\section*{CRediT authorship contribution statement}
+[To be completed by the authors.]
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper. [Authors to confirm.]
+
+\section*{Funding}
+[To be completed by the authors.]
+
+\section*{Ethics statement}
+This secondary analysis used only public, de-identified images under their licences; no human participants were contacted. [Authors to confirm with their institution.]
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work the authors used an AI assistant (Claude, Anthropic) to help write code and draft and edit the text. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article. [Authors to edit to reflect actual use.]
+
+
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+
+\end{document}

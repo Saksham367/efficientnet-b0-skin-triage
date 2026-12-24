@@ -1,0 +1,19 @@
+\scriptsize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llcccc@{}}
+\toprule
+Metric & Comparator & $\Delta$ & 95\% CI & $p_\mathrm{Holm}$ & NI \\
+\midrule
+AUROC & MobileNetV3-Large & -0.056 & (-0.111 to -0.002) & 0.111 & no \\
+ & ResNet-50 & -0.049 & (-0.098 to +0.000) & 0.111 & no \\
+ & VGG-16 & -0.061 & (-0.118 to -0.003) & 0.111 & no \\
+BAcc (0.5) & MobileNetV3-Large & +0.053 & (+0.004 to +0.102) & 0.026 &  \\
+ & ResNet-50 & -0.075 & (-0.128 to -0.026) & 0.010 &  \\
+ & VGG-16 & -0.104 & (-0.161 to -0.049) & 0.006 &  \\
+BAcc (triage) & MobileNetV3-Large & -0.034 & (-0.079 to +0.010) & 0.256 &  \\
+ & ResNet-50 & -0.020 & (-0.068 to +0.030) & 0.390 &  \\
+ & VGG-16 & -0.101 & (-0.156 to -0.047) & 0.002 &  \\
+\bottomrule
+\end{tabular*}
+
+\smallskip
+{\footnotesize $\Delta$, EfficientNet-B0 minus comparator. Paired case-level bootstrap (2,000 resamples); Holm adjustment over the three comparators within each metric. BAcc, balanced accuracy. NI, non-inferiority of EfficientNet-B0 on AUROC (lower bound of the 95\% CI of the difference above $-0.05$).\par}

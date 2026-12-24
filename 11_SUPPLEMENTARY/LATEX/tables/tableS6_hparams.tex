@@ -1,0 +1,18 @@
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lp{11.5cm}@{}}
+\toprule
+Setting & Value \\
+\midrule
+Input & $224\times224$ RGB, centre square crop, bicubic; ImageNet normalisation \\
+Backbones & torchvision ImageNet weights: EfficientNet-B0 (V1), MobileNetV3-Large (V2), ResNet-50 (V2), VGG-16 (V1); last layer replaced by a 2-way layer \\
+Optimiser & AdamW; lr $10^{-4}$ (pretrained layers), $10^{-3}$ (new layer); weight decay $10^{-4}$; batch 32; bfloat16 autocast \\
+Loss & class-weighted cross-entropy, weights $n/(2n_c)$ from the fold's training images \\
+Schedule & $\le$25 epochs; early stopping on inner-validation case-level AUROC (patience 6); best checkpoint \\
+Augmentation & random resized crop (scale 0.7--1), horizontal/vertical flips, $90^\circ$ rotations \\
+Calibration & temperature scaling on validation image logits, $T\in[0.25,10]$ (200 log-spaced values) \\
+Triage threshold & per fold, highest threshold with $\ge$0.90 validation sensitivity \\
+ONNX export & opset 17 (TorchScript exporter), dynamic batch \\
+INT8 & ONNX Runtime 1.30 static QDQ, per-channel INT8 weights, UINT8 activations, 64 calibration images from the fold's training cases; Percentile (99.999) and dynamic variants \\
+Benchmark & batch 1; 10 warm-up and 100 timed runs on 100 different test images; fresh process per configuration; 3 repetitions in random order \\
+\bottomrule
+\end{tabular*}

@@ -1,0 +1,147 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{langan2020ad}
+S.~M. Langan, A.~D. Irvine, S.~Weidinger, {Atopic dermatitis}, The Lancet 396~(10247) (2020) 345--360.
+\newblock \href {https://doi.org/10.1016/s0140-6736(20)31286-1} {\path{doi:10.1016/s0140-6736(20)31286-1}}.
+
+\bibitem{griffiths2021psoriasis}
+C.~E.~M. Griffiths, A.~W. Armstrong, J.~E. Gudjonsson, J.~N. W.~N. Barker, {Psoriasis}, The Lancet 397~(10281) (2021) 1301--1315.
+\newblock \href {https://doi.org/10.1016/s0140-6736(20)32549-6} {\path{doi:10.1016/s0140-6736(20)32549-6}}.
+
+\bibitem{esteva2017}
+A.~Esteva, B.~Kuprel, R.~A. Novoa, J.~Ko, S.~M. Swetter, H.~M. Blau, S.~Thrun, {Dermatologist-level classification of skin cancer with deep neural networks}, Nature 542~(7639) (2017) 115--118.
+\newblock \href {https://doi.org/10.1038/nature21056} {\path{doi:10.1038/nature21056}}.
+
+\bibitem{liu2020skin}
+Y.~Liu, A.~Jain, C.~Eng, D.~H. Way, K.~Lee, P.~Bui, K.~Kanada, G.~de~Oliveira~Marinho, J.~Gallegos, S.~Gabriele, V.~Gupta, N.~Singh, V.~Natarajan, R.~Hofmann-Wellenhof, G.~S. Corrado, L.~H. Peng, D.~R. Webster, D.~Ai, S.~J. Huang, Y.~Liu, R.~C. Dunn, D.~Coz, {A deep learning system for differential diagnosis of skin diseases}, Nature Medicine 26~(6) (2020) 900--908.
+\newblock \href {https://doi.org/10.1038/s41591-020-0842-3} {\path{doi:10.1038/s41591-020-0842-3}}.
+
+\bibitem{tschandl2020collab}
+P.~Tschandl, C.~Rinner, Z.~Apalla, G.~Argenziano, N.~Codella, A.~Halpern, M.~Janda, A.~Lallas, C.~Longo, J.~Malvehy, J.~Paoli, S.~Puig, C.~Rosendahl, H.~P. Soyer, I.~Zalaudek, H.~Kittler, {Human–computer collaboration for skin cancer recognition}, Nature Medicine 26~(8) (2020) 1229--1234.
+\newblock \href {https://doi.org/10.1038/s41591-020-0942-0} {\path{doi:10.1038/s41591-020-0942-0}}.
+
+\bibitem{freeman2020apps}
+K.~Freeman, J.~Dinnes, N.~Chuchu, Y.~Takwoingi, S.~E. Bayliss, R.~N. Matin, A.~Jain, F.~M. Walter, H.~C. Williams, J.~J. Deeks, {Algorithm based smartphone apps to assess risk of skin cancer in adults: systematic review of diagnostic accuracy studies}, BMJ (2020) m127\href {https://doi.org/10.1136/bmj.m127} {\path{doi:10.1136/bmj.m127}}.
+
+\bibitem{tan2019efficientnet}
+M.~Tan, Q.~V. Le, {EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks}, in: International Conference on Machine Learning (ICML), 2019.
+\newblock \href {https://doi.org/10.48550/arxiv.1905.11946} {\path{doi:10.48550/arxiv.1905.11946}}.
+
+\bibitem{sandler2018mnv2}
+M.~Sandler, A.~Howard, M.~Zhu, A.~Zhmoginov, L.-C. Chen, {MobileNetV2: Inverted Residuals and Linear Bottlenecks}, in: 2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition, IEEE, 2018, pp. 4510--4520.
+\newblock \href {https://doi.org/10.1109/cvpr.2018.00474} {\path{doi:10.1109/cvpr.2018.00474}}.
+
+\bibitem{hu2018senet}
+J.~Hu, L.~Shen, G.~Sun, {Squeeze-and-Excitation Networks}, in: 2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition, IEEE, 2018, pp. 7132--7141.
+\newblock \href {https://doi.org/10.1109/cvpr.2018.00745} {\path{doi:10.1109/cvpr.2018.00745}}.
+
+\bibitem{he2016resnet}
+K.~He, X.~Zhang, S.~Ren, J.~Sun, {Deep Residual Learning for Image Recognition}, in: 2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR), IEEE, 2016, pp. 770--778.
+\newblock \href {https://doi.org/10.1109/cvpr.2016.90} {\path{doi:10.1109/cvpr.2016.90}}.
+
+\bibitem{simonyan2015vgg}
+K.~Simonyan, A.~Zisserman, {Very Deep Convolutional Networks for Large-Scale Image Recognition}, in: International Conference on Learning Representations (ICLR), 2015.
+\newblock \href {https://doi.org/10.48550/arxiv.1409.1556} {\path{doi:10.48550/arxiv.1409.1556}}.
+
+\bibitem{howard2019mnv3}
+A.~Howard, M.~Sandler, B.~Chen, W.~Wang, L.-C. Chen, M.~Tan, G.~Chu, V.~Vasudevan, Y.~Zhu, R.~Pang, H.~Adam, Q.~Le, {Searching for MobileNetV3}, in: 2019 IEEE/CVF International Conference on Computer Vision (ICCV), IEEE, 2019, pp. 1314--1324.
+\newblock \href {https://doi.org/10.1109/iccv.2019.00140} {\path{doi:10.1109/iccv.2019.00140}}.
+
+\bibitem{jacob2018quant}
+B.~Jacob, S.~Kligys, B.~Chen, M.~Zhu, M.~Tang, A.~Howard, H.~Adam, D.~Kalenichenko, {Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference}, in: 2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition, IEEE, 2018, pp. 2704--2713.
+\newblock \href {https://doi.org/10.1109/cvpr.2018.00286} {\path{doi:10.1109/cvpr.2018.00286}}.
+
+\bibitem{krishnamoorthi2018}
+R.~Krishnamoorthi, {Quantizing deep convolutional networks for efficient inference: A whitepaper}, in: arXiv preprint arXiv:1806.08342, 2018.
+\newblock \href {https://doi.org/10.48550/arxiv.1806.08342} {\path{doi:10.48550/arxiv.1806.08342}}.
+
+\bibitem{nagel2021white}
+M.~Nagel, M.~Fournarakis, R.~A. Amjad, Y.~Bondarenko, M.~van Baalen, T.~Blankevoort, {A White Paper on Neural Network Quantization}, in: arXiv preprint arXiv:2106.08295, 2021.
+\newblock \href {https://doi.org/10.48550/arxiv.2106.08295} {\path{doi:10.48550/arxiv.2106.08295}}.
+
+\bibitem{kapoor2023leakage}
+S.~Kapoor, A.~Narayanan, {Leakage and the reproducibility crisis in machine-learning-based science}, Patterns 4~(9) (2023) 100804.
+\newblock \href {https://doi.org/10.1016/j.patter.2023.100804} {\path{doi:10.1016/j.patter.2023.100804}}.
+
+\bibitem{varoquaux2022failures}
+G.~Varoquaux, V.~Cheplygina, {Machine learning for medical imaging: methodological failures and recommendations for the future}, npj Digital Medicine 5~(1) (2022) 48.
+\newblock \href {https://doi.org/10.1038/s41746-022-00592-y} {\path{doi:10.1038/s41746-022-00592-y}}.
+
+\bibitem{reddi2020mlperf}
+V.~J. Reddi, C.~Cheng, D.~Kanter, P.~Mattson, G.~Schmuelling, C.-J. Wu, B.~Anderson, M.~Breughe, M.~Charlebois, W.~Chou, R.~Chukka, C.~Coleman, S.~Davis, P.~Deng, G.~Diamos, J.~Duke, D.~Fick, J.~S. Gardner, I.~Hubara, S.~Idgunji, T.~B. Jablin, J.~Jiao, T.~S. John, P.~Kanwar, D.~Lee, J.~Liao, A.~Lokhmotov, F.~Massa, P.~Meng, P.~Micikevicius, C.~Osborne, G.~Pekhimenko, A.~T.~R. Rajan, D.~Sequeira, A.~Sirasao, F.~Sun, H.~Tang, M.~Thomson, F.~Wei, E.~Wu, L.~Xu, K.~Yamada, B.~Yu, G.~Yuan, A.~Zhong, P.~Zhang, Y.~Zhou, {MLPerf Inference Benchmark}, in: 2020 ACM/IEEE 47th Annual International Symposium on Computer Architecture (ISCA), IEEE, 2020, pp. 446--459.
+\newblock \href {https://doi.org/10.1109/isca45697.2020.00045} {\path{doi:10.1109/isca45697.2020.00045}}.
+
+\bibitem{ignatov2019aibench}
+A.~Ignatov, R.~Timofte, A.~Kulik, S.~Yang, K.~Wang, F.~Baum, M.~Wu, L.~Xu, L.~Van~Gool, {AI Benchmark: All About Deep Learning on Smartphones in 2019}, in: 2019 IEEE/CVF International Conference on Computer Vision Workshop (ICCVW), IEEE, 2019, pp. 3617--3635.
+\newblock \href {https://doi.org/10.1109/iccvw.2019.00447} {\path{doi:10.1109/iccvw.2019.00447}}.
+
+\bibitem{ward2024scin}
+A.~Ward, J.~Li, J.~Wang, S.~Lakshminarasimhan, A.~Carrick, B.~Campana, J.~Hartford, P.~K. Sreenivasaiah, T.~Tiyasirisokchai, S.~Virmani, R.~Wong, Y.~Matias, G.~S. Corrado, D.~R. Webster, M.~A. Smith, D.~Siegel, S.~Lin, J.~Ko, A.~Karthikesalingam, C.~Semturs, P.~Rao, {Creating an Empirical Dermatology Dataset Through Crowdsourcing With Web Search Advertisements}, JAMA Network Open 7~(11) (2024) e2446615.
+\newblock \href {https://doi.org/10.1001/jamanetworkopen.2024.46615} {\path{doi:10.1001/jamanetworkopen.2024.46615}}.
+
+\bibitem{fitzpatrick1988}
+T.~B. Fitzpatrick, {The Validity and Practicality of Sun-Reactive Skin Types I Through VI}, Archives of Dermatology 124~(6) (1988) 869.
+\newblock \href {https://doi.org/10.1001/archderm.1988.01670060015008} {\path{doi:10.1001/archderm.1988.01670060015008}}.
+
+\bibitem{groh2021fitz}
+M.~Groh, C.~Harris, L.~Soenksen, F.~Lau, R.~Han, A.~Kim, A.~Koochek, O.~Badri, {Evaluating Deep Neural Networks Trained on Clinical Images in Dermatology with the Fitzpatrick 17k Dataset}, in: 2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), IEEE, 2021, pp. 1820--1828.
+\newblock \href {https://doi.org/10.1109/cvprw53098.2021.00201} {\path{doi:10.1109/cvprw53098.2021.00201}}.
+
+\bibitem{deng2009imagenet}
+J.~Deng, W.~Dong, R.~Socher, L.-J. Li, K.~Li, L.~Fei-Fei, {ImageNet: A large-scale hierarchical image database}, in: 2009 IEEE Conference on Computer Vision and Pattern Recognition, IEEE, 2009, pp. 248--255.
+\newblock \href {https://doi.org/10.1109/cvpr.2009.5206848} {\path{doi:10.1109/cvpr.2009.5206848}}.
+
+\bibitem{loshchilov2019adamw}
+I.~Loshchilov, F.~Hutter, {Decoupled Weight Decay Regularization}, in: International Conference on Learning Representations (ICLR), 2019.
+\newblock \href {https://doi.org/10.48550/arxiv.1711.05101} {\path{doi:10.48550/arxiv.1711.05101}}.
+
+\bibitem{guo2017calibration}
+C.~Guo, G.~Pleiss, Y.~Sun, K.~Q. Weinberger, {On Calibration of Modern Neural Networks}, in: International Conference on Machine Learning (ICML), 2017.
+\newblock \href {https://doi.org/10.48550/arxiv.1706.04599} {\path{doi:10.48550/arxiv.1706.04599}}.
+
+\bibitem{niculescu2005}
+A.~Niculescu-Mizil, R.~Caruana, {Predicting good probabilities with supervised learning}, in: Proceedings of the 22nd international conference on Machine learning - ICML '05, ACM Press, 2005, pp. 625--632.
+\newblock \href {https://doi.org/10.1145/1102351.1102430} {\path{doi:10.1145/1102351.1102430}}.
+
+\bibitem{geifman2017selective}
+Y.~Geifman, R.~El‐Yaniv, {Selective Classification for Deep Neural Networks}, in: Advances in Neural Information Processing Systems (NeurIPS), 2017.
+\newblock \href {https://doi.org/10.48550/arxiv.1705.08500} {\path{doi:10.48550/arxiv.1705.08500}}.
+
+\bibitem{hendrycks2019robustness}
+D.~Hendrycks, T.~G. Dietterich, {Benchmarking Neural Network Robustness to Common Corruptions and Perturbations}, in: International Conference on Learning Representations (ICLR), 2019.
+\newblock \href {https://doi.org/10.48550/arxiv.1903.12261} {\path{doi:10.48550/arxiv.1903.12261}}.
+
+\bibitem{efron1979bootstrap}
+B.~Efron, {Bootstrap Methods: Another Look at the Jackknife}, The Annals of Statistics 7~(1) (1979).
+\newblock \href {https://doi.org/10.1214/aos/1176344552} {\path{doi:10.1214/aos/1176344552}}.
+
+\bibitem{holm1979}
+S.~Holm, {A Simple Sequentially Rejective Multiple Test Procedure}, Scandinavian Journal of Statistics 6 (1979) 65--70.
+\newblock \href {https://doi.org/10.2307/4615733} {\path{doi:10.2307/4615733}}.
+
+\bibitem{piaggio2012noninf}
+G.~Piaggio, D.~R. Elbourne, S.~J. Pocock, S.~J.~W. Evans, D.~G. Altman, f.~t. CONSORT~Group, {Reporting of Noninferiority and Equivalence Randomized Trials}, JAMA 308~(24) (2012) 2594.
+\newblock \href {https://doi.org/10.1001/jama.2012.87802} {\path{doi:10.1001/jama.2012.87802}}.
+
+\bibitem{daneshjou2022clear}
+R.~Daneshjou, C.~Barata, B.~Betz-Stablein, M.~E. Celebi, N.~Codella, M.~Combalia, P.~Guitera, D.~Gutman, A.~Halpern, B.~Helba, H.~Kittler, K.~Kose, K.~Liopyris, J.~Malvehy, H.~S. Seog, H.~P. Soyer, E.~R. Tkaczyk, P.~Tschandl, V.~Rotemberg, {Checklist for Evaluation of Image-Based Artificial Intelligence Reports in Dermatology}, JAMA Dermatology 158~(1) (2022) 90.
+\newblock \href {https://doi.org/10.1001/jamadermatol.2021.4915} {\path{doi:10.1001/jamadermatol.2021.4915}}.
+
+\bibitem{paszke2019pytorch}
+A.~Paszke, S.~Gross, F.~Massa, A.~K. Lerer, J.~Bradbury, G.~Chanan, T.~Killeen, Z.~Lin, N.~E. Gimelshein, L.~Antiga, A.~Desmaison, A.~Köpf, E.~Z. Yang, Z.~DeVito, M.~Raison, A.~Tejani, S.~Chilamkurthy, B.~Steiner, L.~Fang, J.~Bai, S.~Chintala, {PyTorch: An Imperative Style, High-Performance Deep Learning Library}, in: Advances in Neural Information Processing Systems (NeurIPS), 2019.
+\newblock \href {https://doi.org/10.48550/arxiv.1912.01703} {\path{doi:10.48550/arxiv.1912.01703}}.
+
+\bibitem{pedregosa2011sklearn}
+PedregosaFabian, VaroquauxGaël, GramfortAlexandre, MichelVincent, ThirionBertrand, GriselOlivier, BlondelMathieu, PrettenhoferPeter, WeissRon, DubourgVincent, VanderplasJake, PassosAlexandre, CournapeauDavid, BrucherMatthieu, PerrotMatthieu, DuchesnayÉdouard, {Scikit-learn: Machine Learning in Python}, in: Journal of Machine Learning Research, 2011.
+\newblock \href {https://doi.org/10.5555/1953048.2078195} {\path{doi:10.5555/1953048.2078195}}.
+
+\bibitem{daneshjou2022ddi}
+R.~Daneshjou, K.~Vodrahalli, R.~A. Novoa, M.~Jenkins, W.~Liang, V.~Rotemberg, J.~Ko, S.~M. Swetter, E.~E. Bailey, O.~Gevaert, P.~Mukherjee, M.~Phung, K.~Yekrang, B.~Fong, R.~Sahasrabudhe, J.~A.~C. Allerup, U.~Okata-Karigane, J.~Zou, A.~S. Chiou, {Disparities in dermatology AI performance on a diverse, curated clinical image set}, Science Advances 8~(32) (2022) eabq6147.
+\newblock \href {https://doi.org/10.1126/sciadv.abq6147} {\path{doi:10.1126/sciadv.abq6147}}.
+
+\end{thebibliography}

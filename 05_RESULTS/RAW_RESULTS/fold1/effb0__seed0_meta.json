@@ -1,0 +1,71 @@
+{
+ "fold": 1,
+ "seed": 0,
+ "arch": "effb0",
+ "best_epoch": 3,
+ "val_auc": 0.8,
+ "train_seconds": 160.5,
+ "params": 4010110,
+ "n_train": 622,
+ "class_weights": [
+  0.5823969841003418,
+  3.534090995788574
+ ],
+ "device": "xpu",
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.7240210215761731,
+   "val_auc": 0.6813559322033899,
+   "seconds": 84.9
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.5671788749204187,
+   "val_auc": 0.7932203389830509,
+   "seconds": 95.0
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.4526847041304855,
+   "val_auc": 0.8,
+   "seconds": 106.0
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.3432179341553875,
+   "val_auc": 0.7745762711864407,
+   "seconds": 114.8
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.25785706568377575,
+   "val_auc": 0.7949152542372881,
+   "seconds": 123.5
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.22747168864851214,
+   "val_auc": 0.7677966101694915,
+   "seconds": 132.3
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.16957767446708066,
+   "val_auc": 0.7661016949152543,
+   "seconds": 141.1
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.14283101778130056,
+   "val_auc": 0.7338983050847457,
+   "seconds": 149.9
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.10556804124038319,
+   "val_auc": 0.747457627118644,
+   "seconds": 160.5
+  }
+ ]
+}

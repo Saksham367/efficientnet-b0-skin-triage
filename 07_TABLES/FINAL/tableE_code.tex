@@ -1,0 +1,21 @@
+\begin{tabular}{@{}p{5.4cm}p{6.4cm}r@{}}
+\toprule
+Module & Role & Lines \\
+\midrule
+\texttt{common.py} & paths, classes, constants, device and seeding & 34 \\
+\texttt{evaluation/\allowbreak{}edge\_benchmark.py} & CPU latency and memory benchmark & 75 \\
+\texttt{evaluation/\allowbreak{}edge\_export.py} & ONNX export and three INT8 variants & 80 \\
+\texttt{evaluation/\allowbreak{}error\_analysis\_extended.py} & error, agreement, INT8-flip and variability analyses & 182 \\
+\texttt{evaluation/\allowbreak{}evaluate.py} & metrics, operating points, calibration, contrasts, robustness, external & 153 \\
+\texttt{evaluation/\allowbreak{}explain\_quant.py} & Grad-CAM and activation-range analysis & 170 \\
+\texttt{experiments/\allowbreak{}models.py} & the four architectures with a two-way head & 20 \\
+\texttt{experiments/\allowbreak{}train.py} & training with one recipe; exports logits for all perturbations & 103 \\
+\texttt{figure\_generation/\allowbreak{}make\_figures.py} & result figures & 86 \\
+\texttt{figure\_generation/\allowbreak{}pubstyle.py} & figure style & 47 \\
+\texttt{preprocessing/\allowbreak{}build\_dataset.py} & cohort, near-duplicate groups, folds, external set & 96 \\
+\texttt{preprocessing/\allowbreak{}perturb.py} & seven acquisition perturbations & 19 \\
+\texttt{table\_generation/\allowbreak{}make\_tables.py} & LaTeX tables & 117 \\
+\midrule
+Total (13 modules) & & 1182 \\
+\bottomrule
+\end{tabular}

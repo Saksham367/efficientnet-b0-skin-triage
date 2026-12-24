@@ -1,0 +1,11 @@
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Architecture & \multicolumn{2}{c}{AUROC per fold} & Fold SD & \multicolumn{2}{c}{Pooled AUROC} & Best epoch & Min/run \\
+ & min & max & & seed 0 & seed 1 & range & \\
+\midrule
+EfficientNet-B0 & 0.628 & 0.927 & 0.097 & 0.741 & 0.740 & 3--13 & 4.4 \\
+MobileNetV3-Large & 0.715 & 0.936 & 0.074 & 0.802 & 0.791 & 4--20 & 4.1 \\
+ResNet-50 & 0.708 & 0.897 & 0.067 & 0.811 & 0.767 & 2--13 & 5.3 \\
+VGG-16 & 0.661 & 0.942 & 0.078 & 0.814 & 0.788 & 2--13 & 12.3 \\
+\bottomrule
+\end{tabular}

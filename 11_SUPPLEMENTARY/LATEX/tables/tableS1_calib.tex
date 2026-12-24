@@ -1,0 +1,14 @@
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccc@{}}
+\toprule
+Model & Brier & ECE & Brier (TS) & ECE (TS) \\
+\midrule
+EfficientNet-B0 & 0.122 (0.102--0.143) & 0.079 (0.064--0.109) & 0.118 (0.101--0.137) & 0.064 (0.050--0.097) \\
+MobileNetV3-Large & 0.118 (0.092--0.146) & 0.104 (0.080--0.137) & 0.103 (0.084--0.123) & 0.032 (0.028--0.063) \\
+ResNet-50 & 0.118 (0.099--0.138) & 0.083 (0.073--0.113) & 0.114 (0.097--0.132) & 0.083 (0.071--0.115) \\
+VGG-16 & 0.132 (0.115--0.149) & 0.143 (0.122--0.172) & 0.124 (0.109--0.141) & 0.126 (0.102--0.155) \\
+\bottomrule
+\end{tabular*}
+
+\smallskip
+{\footnotesize TS, temperature scaling fitted per fold-seed model on inner-validation image logits. ECE, expected calibration error (10 bins).\par}

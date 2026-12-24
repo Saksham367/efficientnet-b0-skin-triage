@@ -1,0 +1,33 @@
+# Large generated model/data artifacts are excluded from the public repository.
+*.pt
+*.pth
+*.onnx
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.sav
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.zip
+04_EXPERIMENTS/MODELS/
+04_EXPERIMENTS/DERIVED_DATA/*.jpg
+04_EXPERIMENTS/DERIVED_DATA/*.jpeg
+04_EXPERIMENTS/DERIVED_DATA/*.png
+# Do not publish individual-level or restricted medical-derived data.
+**/*cohort*.csv
+**/*cohort*.json
+**/*cases*.csv
+**/*images*.csv
+**/*labels*.csv
+**/*patient*
+**/*predictions*
+**/*out_of_fold*
+**/*per_case*
+**/*case_level*
+04_EXPERIMENTS/DERIVED_DATA/
+11_SUPPLEMENTARY/DATA/
+*.jpg
+*.jpeg

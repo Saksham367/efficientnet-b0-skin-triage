@@ -1,0 +1,14 @@
+module,lines
+common.py,34
+evaluation/edge_benchmark.py,75
+evaluation/edge_export.py,80
+evaluation/error_analysis_extended.py,182
+evaluation/evaluate.py,153
+evaluation/explain_quant.py,170
+experiments/models.py,20
+experiments/train.py,103
+figure_generation/make_figures.py,86
+figure_generation/pubstyle.py,47
+preprocessing/build_dataset.py,96
+preprocessing/perturb.py,19
+table_generation/make_tables.py,117

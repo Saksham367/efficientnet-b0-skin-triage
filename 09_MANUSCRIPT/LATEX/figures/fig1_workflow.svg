@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="406.08pt" height="187.272pt" viewBox="0 0 406.08 187.272" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-08T23:43:44.772583</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.272 
+L 406.08 187.272 
+L 406.08 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.60576 79.731648 
+L 120.27744 79.731648 
+Q 128.31264 79.731648 128.31264 76.072608 
+L 128.31264 16.064352 
+Q 128.31264 12.405312 120.27744 12.405312 
+L 12.60576 12.405312 
+Q 4.57056 12.405312 4.57056 16.064352 
+L 4.57056 76.072608 
+Q 4.57056 79.731648 12.60576 79.731648 
+z
+" clip-path="url(#p8c19da020f)" style="fill: #eef4fc; stroke: #2a78d6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 145.18656 79.731648 
+L 260.89344 79.731648 
+Q 268.92864 79.731648 268.92864 76.072608 
+L 268.92864 16.064352 
+Q 268.92864 12.405312 260.89344 12.405312 
+L 145.18656 12.405312 
+Q 137.15136 12.405312 137.15136 16.064352 
+L 137.15136 76.072608 
+Q 137.15136 79.731648 145.18656 79.731648 
+z
+" clip-path="url(#p8c19da020f)" style="fill: #fdf0ea; stroke: #eb6834; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 285.80256 79.731648 
+L 393.47424 79.731648 
+Q 401.50944 79.731648 401.50944 76.072608 
+L 401.50944 16.064352 
+Q 401.50944 12.405312 393.47424 12.405312 
+L 285.80256 12.405312 
+Q 277.76736 12.405312 277.76736 16.064352 
+L 277.76736 76.072608 
+Q 277.76736 79.731648 285.80256 79.731648 
+z
+" clip-path="url(#p8c19da020f)" style="fill: #eef4fc; stroke: #2a78d6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 16.62336 173.037168 
+L 204.64704 173.037168 
+Q 212.68224 173.037168 212.68224 169.378128 
+L 212.68224 127.665072 
+Q 212.68224 124.006032 204.64704 124.006032 
+L 16.62336 124.006032 
+Q 8.58816 124.006032 8.58816 127.665072 
+L 8.58816 169.378128 
+Q 8.58816 173.037168 16.62336 173.037168 
+z
+" clip-path="url(#p8c19da020f)" style="fill: #f3f3f1; stroke: #52514e; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 225.53856 173.037168 
+L 389.45664 173.037168 
+Q 397.49184 173.037168 397.49184 169.378128 
+L 397.49184 127.665072 
+Q 397.49184 124.006032 389.45664 124.006032 
+L 225.53856 124.006032 
+Q 217.50336 124.006032 217.50336 127.665072 
+L 217.50336 169.378128 
+Q 217.50336 173.037168 225.53856 173.037168 
+z
+" clip-path="url(#p8c19da020f)" style="fill: #f3f3f1; stroke: #52514e; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 127.703134 46.06848 
+Q 132.730095 46.06848 136.750826 46.06848 
+" clip-path="url(#p8c19da020f)" style="fill: none; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 133.550826 44.46848 
+L 136.750826 46.06848 
+L 133.550826 47.66848 
+z
+" clip-path="url(#p8c19da020f)" style="fill: #52514e; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 268.319134 46.06848 
+Q 273.346095 46.06848 277.366826 46.06848 
+" clip-path="url(#p8c19da020f)" style="fill: none; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 274.166826 44.46848 
+L 277.366826 46.06848 
+L 274.166826 47.66848 
+z
+" clip-path="url(#p8c19da020f)" style="fill: #52514e; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 202.146069 79.442313 
+Q 156.838861 101.868216 112.433459 123.847748 
+" clip-path="url(#p8c19da020f)" style="fill: none; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 116.011139 123.862161 
+L 112.433459 123.847748 
+L 114.591598 120.994252 
+z
+" clip-path="url(#p8c19da020f)" style="fill: #52514e; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 203.954897 79.400438 
+Q 255.269647 101.869211 305.662654 123.934387 
+" clip-path="url(#p8c19da020f)" style="fill: none; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 303.373095 121.18522 
+L 305.662654 123.934387 
+L 302.089585 124.116533 
+z
+" clip-path="url(#p8c19da020f)" style="fill: #52514e; stroke: #52514e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(25.7256 31.83448)">SCIN eczema vs psoriasis</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(29.4996 39.83448)">433 cases, 963 images</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(31.4271 47.83448)">near-duplicate groups</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(32.6451 55.83448)">5 group-disjoint folds</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(37.7416 64.45448)">+ inner validation</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(159.403 35.83448)">Same training recipe (GPU)</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(152.745 43.75948)">EfficientNet-B0 | MobileNetV3-L</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(170.9935 51.75948)">ResNet-50 | VGG-16</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(177.3285 59.83448)">2 seeds per fold</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(319.1994 36.45448)">External test</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(317.2189 43.83448)">Fitzpatrick17k</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(305.8169 51.83448)">104 psoriasis images</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(313.0604 59.83448)">(sensitivity only)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.2px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(28.171325 142.482413)">Accuracy: AUROC, sensitivity/specificity at 0.5 and at</text>
+    <text style="font-size: 6.2px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(28.769528 150.232413)">validation 90 %-sensitivity threshold; calibration and</text>
+    <text style="font-size: 6.2px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(21.522309 157.982412)">temperature scaling; abstention; perturbations; skin type</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.2px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(243.321788 138.607413)">Deployment (laptop CPU, seed-0 models)</text>
+    <text style="font-size: 6.2px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(235.936038 146.357413)">ONNX fp32 vs INT8 (static MinMax, Percentile,</text>
+    <text style="font-size: 6.2px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(233.540319 154.107413)">dynamic): accuracy, size, latency (1/4 threads),</text>
+    <text style="font-size: 6.2px; font-family: 'DejaVu Sans'; fill: #0b0b0b" transform="translate(246.386913 161.857412)">peak memory; PyTorch eager reference</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8c19da020f">
+   <rect x="2.16" y="2.16" width="401.76" height="182.952"/>
+  </clipPath>
+ </defs>
+</svg>

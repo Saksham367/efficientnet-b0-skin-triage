@@ -1,0 +1,422 @@
+{
+"tan2019efficientnet": {
+"bib": "@inproceedings{tan2019efficientnet,\n  author = {Mingxing Tan and Quoc Viet Le},\n  title = {{EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks}},\n  year = {2019},\n  doi = {10.48550/arxiv.1905.11946},\n  booktitle = {International Conference on Machine Learning (ICML)}\n}\n",
+"row": [
+"tan2019efficientnet",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1905.11946",
+"EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+"International Conference on Machine Learning (ICML) 2019",
+"1.00"
+]
+},
+"howard2019mnv3": {
+"bib": "@inproceedings{howard2019mnv3,\n  author = {Howard, Andrew and Sandler, Mark and Chen, Bo and Wang, Weijun and Chen, Liang-Chieh and Tan, Mingxing and Chu, Grace and Vasudevan, Vijay and Zhu, Yukun and Pang, Ruoming and Adam, Hartwig and Le, Quoc},\n  title = {{Searching for MobileNetV3}},\n  year = {2019},\n  doi = {10.1109/iccv.2019.00140},\n  booktitle = {2019 IEEE/CVF International Conference on Computer Vision (ICCV)},\n  pages = {1314--1324},\n  publisher = {IEEE}\n}\n",
+"row": [
+"howard2019mnv3",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/iccv.2019.00140",
+"Searching for MobileNetV3",
+"2019 IEEE/CVF International Conference on Computer Vision (ICCV) 2019",
+"1.00"
+]
+},
+"sandler2018mnv2": {
+"bib": "@inproceedings{sandler2018mnv2,\n  author = {Sandler, Mark and Howard, Andrew and Zhu, Menglong and Zhmoginov, Andrey and Chen, Liang-Chieh},\n  title = {{MobileNetV2: Inverted Residuals and Linear Bottlenecks}},\n  year = {2018},\n  doi = {10.1109/cvpr.2018.00474},\n  booktitle = {2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n  pages = {4510--4520},\n  publisher = {IEEE}\n}\n",
+"row": [
+"sandler2018mnv2",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/cvpr.2018.00474",
+"MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+"2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition 2018",
+"1.00"
+]
+},
+"he2016resnet": {
+"bib": "@inproceedings{he2016resnet,\n  author = {He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian},\n  title = {{Deep Residual Learning for Image Recognition}},\n  year = {2016},\n  doi = {10.1109/cvpr.2016.90},\n  booktitle = {2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages = {770--778},\n  publisher = {IEEE}\n}\n",
+"row": [
+"he2016resnet",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/cvpr.2016.90",
+"Deep Residual Learning for Image Recognition",
+"2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR) 2016",
+"1.00"
+]
+},
+"simonyan2015vgg": {
+"bib": "@inproceedings{simonyan2015vgg,\n  author = {Karen Simonyan and Andrew Zisserman},\n  title = {{Very Deep Convolutional Networks for Large-Scale Image Recognition}},\n  year = {2015},\n  doi = {10.48550/arxiv.1409.1556},\n  booktitle = {International Conference on Learning Representations (ICLR)}\n}\n",
+"row": [
+"simonyan2015vgg",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1409.1556",
+"Very Deep Convolutional Networks for Large-Scale Image Recognition",
+"International Conference on Learning Representations (ICLR) 2015",
+"1.00"
+]
+},
+"hu2018senet": {
+"bib": "@inproceedings{hu2018senet,\n  author = {Hu, Jie and Shen, Li and Sun, Gang},\n  title = {{Squeeze-and-Excitation Networks}},\n  year = {2018},\n  doi = {10.1109/cvpr.2018.00745},\n  booktitle = {2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n  pages = {7132--7141},\n  publisher = {IEEE}\n}\n",
+"row": [
+"hu2018senet",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/cvpr.2018.00745",
+"Squeeze-and-Excitation Networks",
+"2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition 2018",
+"1.00"
+]
+},
+"deng2009imagenet": {
+"bib": "@inproceedings{deng2009imagenet,\n  author = {Deng, Jia and Dong, Wei and Socher, Richard and Li, Li-Jia and Kai Li and Li Fei-Fei},\n  title = {{ImageNet: A large-scale hierarchical image database}},\n  year = {2009},\n  doi = {10.1109/cvpr.2009.5206848},\n  booktitle = {2009 IEEE Conference on Computer Vision and Pattern Recognition},\n  pages = {248--255},\n  publisher = {IEEE}\n}\n",
+"row": [
+"deng2009imagenet",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/cvpr.2009.5206848",
+"ImageNet: A large-scale hierarchical image database",
+"2009 IEEE Conference on Computer Vision and Pattern Recognition 2009",
+"1.00"
+]
+},
+"jacob2018quant": {
+"bib": "@inproceedings{jacob2018quant,\n  author = {Jacob, Benoit and Kligys, Skirmantas and Chen, Bo and Zhu, Menglong and Tang, Matthew and Howard, Andrew and Adam, Hartwig and Kalenichenko, Dmitry},\n  title = {{Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference}},\n  year = {2018},\n  doi = {10.1109/cvpr.2018.00286},\n  booktitle = {2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n  pages = {2704--2713},\n  publisher = {IEEE}\n}\n",
+"row": [
+"jacob2018quant",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/cvpr.2018.00286",
+"Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+"2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition 2018",
+"1.00"
+]
+},
+"krishnamoorthi2018": {
+"bib": "@inproceedings{krishnamoorthi2018,\n  author = {Raghuraman Krishnamoorthi},\n  title = {{Quantizing deep convolutional networks for efficient inference: A whitepaper}},\n  year = {2018},\n  doi = {10.48550/arxiv.1806.08342},\n  booktitle = {arXiv preprint arXiv:1806.08342}\n}\n",
+"row": [
+"krishnamoorthi2018",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1806.08342",
+"Quantizing deep convolutional networks for efficient inference: A whitepaper",
+"arXiv preprint arXiv:1806.08342 2018",
+"1.00"
+]
+},
+"nagel2021white": {
+"bib": "@inproceedings{nagel2021white,\n  author = {Markus Nagel and Marios Fournarakis and Rana Ali Amjad and Yelysei Bondarenko and Mart van Baalen and Tijmen Blankevoort},\n  title = {{A White Paper on Neural Network Quantization}},\n  year = {2021},\n  doi = {10.48550/arxiv.2106.08295},\n  booktitle = {arXiv preprint arXiv:2106.08295}\n}\n",
+"row": [
+"nagel2021white",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.2106.08295",
+"A White Paper on Neural Network Quantization",
+"arXiv preprint arXiv:2106.08295 2021",
+"1.00"
+]
+},
+"reddi2020mlperf": {
+"bib": "@inproceedings{reddi2020mlperf,\n  author = {Reddi, Vijay Janapa and Cheng, Christine and Kanter, David and Mattson, Peter and Schmuelling, Guenther and Wu, Carole-Jean and Anderson, Brian and Breughe, Maximilien and Charlebois, Mark and Chou, William and Chukka, Ramesh and Coleman, Cody and Davis, Sam and Deng, Pan and Diamos, Greg and Duke, Jared and Fick, Dave and Gardner, J. Scott and Hubara, Itay and Idgunji, Sachin and Jablin, Thomas B. and Jiao, Jeff and John, Tom St. and Kanwar, Pankaj and Lee, David and Liao, Jeffery and Lokhmotov, Anton and Massa, Francisco and Meng, Peng and Micikevicius, Paulius and Osborne, Colin and Pekhimenko, Gennady and Rajan, Arun Tejusve Raghunath and Sequeira, Dilip and Sirasao, Ashish and Sun, Fei and Tang, Hanlin and Thomson, Michael and Wei, Frank and Wu, Ephrem and Xu, Lingjie and Yamada, Koichi and Yu, Bing and Yuan, George and Zhong, Aaron and Zhang, Peizhao and Zhou, Yuchen},\n  title = {{MLPerf Inference Benchmark}},\n  year = {2020},\n  doi = {10.1109/isca45697.2020.00045},\n  booktitle = {2020 ACM/IEEE 47th Annual International Symposium on Computer Architecture (ISCA)},\n  pages = {446--459},\n  publisher = {IEEE}\n}\n",
+"row": [
+"reddi2020mlperf",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/isca45697.2020.00045",
+"MLPerf Inference Benchmark",
+"2020 ACM/IEEE 47th Annual International Symposium on Computer Architecture (ISCA) 2020",
+"1.00"
+]
+},
+"ignatov2019aibench": {
+"bib": "@inproceedings{ignatov2019aibench,\n  author = {Ignatov, Andrey and Timofte, Radu and Kulik, Andrei and Yang, Seungsoo and Wang, Ke and Baum, Felix and Wu, Max and Xu, Lirong and Van Gool, Luc},\n  title = {{AI Benchmark: All About Deep Learning on Smartphones in 2019}},\n  year = {2019},\n  doi = {10.1109/iccvw.2019.00447},\n  booktitle = {2019 IEEE/CVF International Conference on Computer Vision Workshop (ICCVW)},\n  pages = {3617--3635},\n  publisher = {IEEE}\n}\n",
+"row": [
+"ignatov2019aibench",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/iccvw.2019.00447",
+"AI Benchmark: All About Deep Learning on Smartphones in 2019",
+"2019 IEEE/CVF International Conference on Computer Vision Workshop (ICCVW) 2019",
+"1.00"
+]
+},
+"guo2017calibration": {
+"bib": "@inproceedings{guo2017calibration,\n  author = {Chuan Guo and Geoff Pleiss and Yu Sun and Kilian Q. Weinberger},\n  title = {{On Calibration of Modern Neural Networks}},\n  year = {2017},\n  doi = {10.48550/arxiv.1706.04599},\n  booktitle = {International Conference on Machine Learning (ICML)}\n}\n",
+"row": [
+"guo2017calibration",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1706.04599",
+"On Calibration of Modern Neural Networks",
+"International Conference on Machine Learning (ICML) 2017",
+"1.00"
+]
+},
+"niculescu2005": {
+"bib": "@inproceedings{niculescu2005,\n  author = {Niculescu-Mizil, Alexandru and Caruana, Rich},\n  title = {{Predicting good probabilities with supervised learning}},\n  year = {2005},\n  doi = {10.1145/1102351.1102430},\n  booktitle = {Proceedings of the 22nd international conference on Machine learning  - ICML '05},\n  pages = {625--632},\n  publisher = {ACM Press}\n}\n",
+"row": [
+"niculescu2005",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1145/1102351.1102430",
+"Predicting good probabilities with supervised learning",
+"Proceedings of the 22nd international conference on Machine learning  - ICML '05 2005",
+"1.00"
+]
+},
+"geifman2017selective": {
+"bib": "@inproceedings{geifman2017selective,\n  author = {Yonatan Geifman and Ran El\u2010Yaniv},\n  title = {{Selective Classification for Deep Neural Networks}},\n  year = {2017},\n  doi = {10.48550/arxiv.1705.08500},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)}\n}\n",
+"row": [
+"geifman2017selective",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1705.08500",
+"Selective Classification for Deep Neural Networks",
+"Advances in Neural Information Processing Systems (NeurIPS) 2017",
+"1.00"
+]
+},
+"hendrycks2019robustness": {
+"bib": "@inproceedings{hendrycks2019robustness,\n  author = {Dan Hendrycks and Thomas G. Dietterich},\n  title = {{Benchmarking Neural Network Robustness to Common Corruptions and Perturbations}},\n  year = {2019},\n  doi = {10.48550/arxiv.1903.12261},\n  booktitle = {International Conference on Learning Representations (ICLR)}\n}\n",
+"row": [
+"hendrycks2019robustness",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1903.12261",
+"Benchmarking Neural Network Robustness to Common Corruptions and Perturbations",
+"International Conference on Learning Representations (ICLR) 2019",
+"1.00"
+]
+},
+"esteva2017": {
+"bib": "@article{esteva2017,\n  author = {Esteva, Andre and Kuprel, Brett and Novoa, Roberto A. and Ko, Justin and Swetter, Susan M. and Blau, Helen M. and Thrun, Sebastian},\n  title = {{Dermatologist-level classification of skin cancer with deep neural networks}},\n  year = {2017},\n  doi = {10.1038/nature21056},\n  journal = {Nature},\n  volume = {542},\n  number = {7639},\n  pages = {115--118}\n}\n",
+"row": [
+"esteva2017",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1038/nature21056",
+"Dermatologist-level classification of skin cancer with deep neural networks",
+"Nature 2017",
+"1.00"
+]
+},
+"liu2020skin": {
+"bib": "@article{liu2020skin,\n  author = {Liu, Yuan and Jain, Ayush and Eng, Clara and Way, David H. and Lee, Kang and Bui, Peggy and Kanada, Kimberly and de Oliveira Marinho, Guilherme and Gallegos, Jessica and Gabriele, Sara and Gupta, Vishakha and Singh, Nalini and Natarajan, Vivek and Hofmann-Wellenhof, Rainer and Corrado, Greg S. and Peng, Lily H. and Webster, Dale R. and Ai, Dennis and Huang, Susan J. and Liu, Yun and Dunn, R. Carter and Coz, David},\n  title = {{A deep learning system for differential diagnosis of skin diseases}},\n  year = {2020},\n  doi = {10.1038/s41591-020-0842-3},\n  journal = {Nature Medicine},\n  volume = {26},\n  number = {6},\n  pages = {900--908}\n}\n",
+"row": [
+"liu2020skin",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1038/s41591-020-0842-3",
+"A deep learning system for differential diagnosis of skin diseases",
+"Nature Medicine 2020",
+"1.00"
+]
+},
+"tschandl2020collab": {
+"bib": "@article{tschandl2020collab,\n  author = {Tschandl, Philipp and Rinner, Christoph and Apalla, Zoe and Argenziano, Giuseppe and Codella, Noel and Halpern, Allan and Janda, Monika and Lallas, Aimilios and Longo, Caterina and Malvehy, Josep and Paoli, John and Puig, Susana and Rosendahl, Cliff and Soyer, H. Peter and Zalaudek, Iris and Kittler, Harald},\n  title = {{Human\u2013computer collaboration for skin cancer recognition}},\n  year = {2020},\n  doi = {10.1038/s41591-020-0942-0},\n  journal = {Nature Medicine},\n  volume = {26},\n  number = {8},\n  pages = {1229--1234}\n}\n",
+"row": [
+"tschandl2020collab",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1038/s41591-020-0942-0",
+"Human\u2013computer collaboration for skin cancer recognition",
+"Nature Medicine 2020",
+"1.00"
+]
+},
+"freeman2020apps": {
+"bib": "@article{freeman2020apps,\n  author = {Freeman, Karoline and Dinnes, Jacqueline and Chuchu, Naomi and Takwoingi, Yemisi and Bayliss, Sue E and Matin, Rubeta N and Jain, Abhilash and Walter, Fiona M and Williams, Hywel C and Deeks, Jonathan J},\n  title = {{Algorithm based smartphone apps to assess risk of skin cancer in adults: systematic review of diagnostic accuracy studies}},\n  year = {2020},\n  doi = {10.1136/bmj.m127},\n  journal = {BMJ},\n  pages = {m127}\n}\n",
+"row": [
+"freeman2020apps",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1136/bmj.m127",
+"Algorithm based smartphone apps to assess risk of skin cancer in adults: systematic review of diagnostic accuracy studies",
+"BMJ 2020",
+"1.00"
+]
+},
+"ward2024scin": {
+"bib": "@article{ward2024scin,\n  author = {Ward, Abbi and Li, Jimmy and Wang, Julie and Lakshminarasimhan, Sriram and Carrick, Ashley and Campana, Bilson and Hartford, Jay and Sreenivasaiah, Pradeep K. and Tiyasirisokchai, Tiya and Virmani, Sunny and Wong, Renee and Matias, Yossi and Corrado, Greg S. and Webster, Dale R. and Smith, Margaret Ann and Siegel, Dawn and Lin, Steven and Ko, Justin and Karthikesalingam, Alan and Semturs, Christopher and Rao, Pooja},\n  title = {{Creating an Empirical Dermatology Dataset Through Crowdsourcing With Web Search Advertisements}},\n  year = {2024},\n  doi = {10.1001/jamanetworkopen.2024.46615},\n  journal = {JAMA Network Open},\n  volume = {7},\n  number = {11},\n  pages = {e2446615}\n}\n",
+"row": [
+"ward2024scin",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1001/jamanetworkopen.2024.46615",
+"Creating an Empirical Dermatology Dataset Through Crowdsourcing With Web Search Advertisements",
+"JAMA Network Open 2024",
+"1.00"
+]
+},
+"groh2021fitz": {
+"bib": "@inproceedings{groh2021fitz,\n  author = {Groh, Matthew and Harris, Caleb and Soenksen, Luis and Lau, Felix and Han, Rachel and Kim, Aerin and Koochek, Arash and Badri, Omar},\n  title = {{Evaluating Deep Neural Networks Trained on Clinical Images in Dermatology with the Fitzpatrick 17k Dataset}},\n  year = {2021},\n  doi = {10.1109/cvprw53098.2021.00201},\n  booktitle = {2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)},\n  pages = {1820--1828},\n  publisher = {IEEE}\n}\n",
+"row": [
+"groh2021fitz",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1109/cvprw53098.2021.00201",
+"Evaluating Deep Neural Networks Trained on Clinical Images in Dermatology with the Fitzpatrick 17k Dataset",
+"2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) 2021",
+"1.00"
+]
+},
+"daneshjou2022ddi": {
+"bib": "@article{daneshjou2022ddi,\n  author = {Daneshjou, Roxana and Vodrahalli, Kailas and Novoa, Roberto A. and Jenkins, Melissa and Liang, Weixin and Rotemberg, Veronica and Ko, Justin and Swetter, Susan M. and Bailey, Elizabeth E. and Gevaert, Olivier and Mukherjee, Pritam and Phung, Michelle and Yekrang, Kiana and Fong, Bradley and Sahasrabudhe, Rachna and Allerup, Johan A. C. and Okata-Karigane, Utako and Zou, James and Chiou, Albert S.},\n  title = {{Disparities in dermatology AI performance on a diverse, curated clinical image set}},\n  year = {2022},\n  doi = {10.1126/sciadv.abq6147},\n  journal = {Science Advances},\n  volume = {8},\n  number = {32},\n  pages = {eabq6147}\n}\n",
+"row": [
+"daneshjou2022ddi",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1126/sciadv.abq6147",
+"Disparities in dermatology AI performance on a diverse, curated clinical image set",
+"Science Advances 2022",
+"1.00"
+]
+},
+"daneshjou2022clear": {
+"bib": "@article{daneshjou2022clear,\n  author = {Daneshjou, Roxana and Barata, Catarina and Betz-Stablein, Brigid and Celebi, M. Emre and Codella, Noel and Combalia, Marc and Guitera, Pascale and Gutman, David and Halpern, Allan and Helba, Brian and Kittler, Harald and Kose, Kivanc and Liopyris, Konstantinos and Malvehy, Josep and Seog, Han Seung and Soyer, H. Peter and Tkaczyk, Eric R. and Tschandl, Philipp and Rotemberg, Veronica},\n  title = {{Checklist for Evaluation of Image-Based Artificial Intelligence Reports in Dermatology}},\n  year = {2022},\n  doi = {10.1001/jamadermatol.2021.4915},\n  journal = {JAMA Dermatology},\n  volume = {158},\n  number = {1},\n  pages = {90}\n}\n",
+"row": [
+"daneshjou2022clear",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1001/jamadermatol.2021.4915",
+"Checklist for Evaluation of Image-Based Artificial Intelligence Reports in Dermatology",
+"JAMA Dermatology 2022",
+"1.00"
+]
+},
+"fitzpatrick1988": {
+"bib": "@article{fitzpatrick1988,\n  author = {Fitzpatrick, Thomas B.},\n  title = {{The Validity and Practicality of Sun-Reactive Skin Types I Through VI}},\n  year = {1988},\n  doi = {10.1001/archderm.1988.01670060015008},\n  journal = {Archives of Dermatology},\n  volume = {124},\n  number = {6},\n  pages = {869}\n}\n",
+"row": [
+"fitzpatrick1988",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1001/archderm.1988.01670060015008",
+"The Validity and Practicality of Sun-Reactive Skin Types I Through VI",
+"Archives of Dermatology 1988",
+"1.00"
+]
+},
+"langan2020ad": {
+"bib": "@article{langan2020ad,\n  author = {Langan, Sin\u00e9ad M and Irvine, Alan D and Weidinger, Stephan},\n  title = {{Atopic dermatitis}},\n  year = {2020},\n  doi = {10.1016/s0140-6736(20)31286-1},\n  journal = {The Lancet},\n  volume = {396},\n  number = {10247},\n  pages = {345--360}\n}\n",
+"row": [
+"langan2020ad",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1016/s0140-6736(20)31286-1",
+"Atopic dermatitis",
+"The Lancet 2020",
+"1.00"
+]
+},
+"griffiths2021psoriasis": {
+"bib": "@article{griffiths2021psoriasis,\n  author = {Griffiths, Christopher E M and Armstrong, April W and Gudjonsson, Johann E and Barker, Jonathan N W N},\n  title = {{Psoriasis}},\n  year = {2021},\n  doi = {10.1016/s0140-6736(20)32549-6},\n  journal = {The Lancet},\n  volume = {397},\n  number = {10281},\n  pages = {1301--1315}\n}\n",
+"row": [
+"griffiths2021psoriasis",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1016/s0140-6736(20)32549-6",
+"Psoriasis",
+"The Lancet 2021",
+"1.00"
+]
+},
+"kapoor2023leakage": {
+"bib": "@article{kapoor2023leakage,\n  author = {Kapoor, Sayash and Narayanan, Arvind},\n  title = {{Leakage and the reproducibility crisis in machine-learning-based science}},\n  year = {2023},\n  doi = {10.1016/j.patter.2023.100804},\n  journal = {Patterns},\n  volume = {4},\n  number = {9},\n  pages = {100804}\n}\n",
+"row": [
+"kapoor2023leakage",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1016/j.patter.2023.100804",
+"Leakage and the reproducibility crisis in machine-learning-based science",
+"Patterns 2023",
+"1.00"
+]
+},
+"varoquaux2022failures": {
+"bib": "@article{varoquaux2022failures,\n  author = {Varoquaux, Ga\u00ebl and Cheplygina, Veronika},\n  title = {{Machine learning for medical imaging: methodological failures and recommendations for the future}},\n  year = {2022},\n  doi = {10.1038/s41746-022-00592-y},\n  journal = {npj Digital Medicine},\n  volume = {5},\n  number = {1},\n  pages = {48}\n}\n",
+"row": [
+"varoquaux2022failures",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1038/s41746-022-00592-y",
+"Machine learning for medical imaging: methodological failures and recommendations for the future",
+"npj Digital Medicine 2022",
+"1.00"
+]
+},
+"efron1979bootstrap": {
+"bib": "@article{efron1979bootstrap,\n  author = {Efron, B.},\n  title = {{Bootstrap Methods: Another Look at the Jackknife}},\n  year = {1979},\n  doi = {10.1214/aos/1176344552},\n  journal = {The Annals of Statistics},\n  volume = {7},\n  number = {1}\n}\n",
+"row": [
+"efron1979bootstrap",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1214/aos/1176344552",
+"Bootstrap Methods: Another Look at the Jackknife",
+"The Annals of Statistics 1979",
+"1.00"
+]
+},
+"holm1979": {
+"bib": "@article{holm1979,\n  author = {Sture Holm},\n  title = {{A Simple Sequentially Rejective Multiple Test Procedure}},\n  year = {1979},\n  doi = {10.2307/4615733},\n  journal = {Scandinavian Journal of Statistics},\n  volume = {6},\n  pages = {65--70}\n}\n",
+"row": [
+"holm1979",
+"VERIFIED",
+"OpenAlex",
+"https://doi.org/10.2307/4615733",
+"A Simple Sequentially Rejective Multiple Test Procedure",
+"Scandinavian Journal of Statistics 1979",
+"1.00"
+]
+},
+"pedregosa2011sklearn": {
+"bib": "@inproceedings{pedregosa2011sklearn,\n  author = {PedregosaFabian and VaroquauxGa\u00ebl and GramfortAlexandre and MichelVincent and ThirionBertrand and GriselOlivier and BlondelMathieu and PrettenhoferPeter and WeissRon and DubourgVincent and VanderplasJake and PassosAlexandre and CournapeauDavid and BrucherMatthieu and PerrotMatthieu and Duchesnay\u00c9douard},\n  title = {{Scikit-learn: Machine Learning in Python}},\n  year = {2011},\n  doi = {10.5555/1953048.2078195},\n  booktitle = {Journal of Machine Learning Research}\n}\n",
+"row": [
+"pedregosa2011sklearn",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.5555/1953048.2078195",
+"Scikit-learn: Machine Learning in Python",
+"Journal of Machine Learning Research 2011",
+"1.00"
+]
+},
+"paszke2019pytorch": {
+"bib": "@inproceedings{paszke2019pytorch,\n  author = {Adam Paszke and Sam Gross and Francisco Massa and Adam K. Lerer and James Bradbury and Gregory Chanan and Trevor Killeen and Zeming Lin and Natalia E. Gimelshein and Luca Antiga and Alban Desmaison and K\u00f6pf, Andreas and Edward Z. Yang and Zachary DeVito and Martin Raison and Alykhan Tejani and Sasank Chilamkurthy and Benoit Steiner and Lu Fang and Junjie Bai and Soumith Chintala},\n  title = {{PyTorch: An Imperative Style, High-Performance Deep Learning Library}},\n  year = {2019},\n  doi = {10.48550/arxiv.1912.01703},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)}\n}\n",
+"row": [
+"paszke2019pytorch",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1912.01703",
+"PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+"Advances in Neural Information Processing Systems (NeurIPS) 2019",
+"1.00"
+]
+},
+"loshchilov2019adamw": {
+"bib": "@inproceedings{loshchilov2019adamw,\n  author = {Ilya Loshchilov and Frank Hutter},\n  title = {{Decoupled Weight Decay Regularization}},\n  year = {2019},\n  doi = {10.48550/arxiv.1711.05101},\n  booktitle = {International Conference on Learning Representations (ICLR)}\n}\n",
+"row": [
+"loshchilov2019adamw",
+"VERIFIED",
+"OpenAlex (venue per proceedings record)",
+"https://doi.org/10.48550/arxiv.1711.05101",
+"Decoupled Weight Decay Regularization",
+"International Conference on Learning Representations (ICLR) 2019",
+"0.85"
+]
+},
+"piaggio2012noninf": {
+"bib": "@article{piaggio2012noninf,\n  author = {Piaggio, Gilda and Elbourne, Diana R. and Pocock, Stuart J. and Evans, Stephen J. W. and Altman, Douglas G. and CONSORT Group, for the},\n  title = {{Reporting of Noninferiority and Equivalence Randomized Trials}},\n  year = {2012},\n  doi = {10.1001/jama.2012.87802},\n  journal = {JAMA},\n  volume = {308},\n  number = {24},\n  pages = {2594}\n}\n",
+"row": [
+"piaggio2012noninf",
+"VERIFIED",
+"Crossref",
+"https://doi.org/10.1001/jama.2012.87802",
+"Reporting of Noninferiority and Equivalence Randomized Trials",
+"JAMA 2012",
+"1.00"
+]
+}
+}

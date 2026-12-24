@@ -1,0 +1,16 @@
+[
+ {"key":"howard2017mobilenets","q":"MobileNets: Efficient convolutional neural networks for mobile vision applications","year":2017,"dblp":true},
+ {"key":"tan2021efficientnetv2","q":"EfficientNetV2: Smaller models and faster training","year":2021,"dblp":true},
+ {"key":"ramachandran2017swish","q":"Searching for activation functions","year":2017,"dblp":true},
+ {"key":"sheng2018quantfriendly","q":"A quantization-friendly separable convolution for MobileNets","year":2018},
+ {"key":"nagel2019datafree","q":"Data-free quantization through weight equalization and bias correction","year":2019},
+ {"key":"gholami2022survey","q":"A survey of quantization methods for efficient neural network inference","year":2021,"dblp":true},
+ {"key":"selvaraju2017gradcam","q":"Grad-CAM: Visual explanations from deep networks via gradient-based localization","year":2017},
+ {"key":"adebayo2018sanity","q":"Sanity checks for saliency maps","year":2018,"dblp":true},
+ {"key":"geirhos2020shortcut","q":"Shortcut learning in deep neural networks","year":2020,"doi":"10.1038/s42256-020-00257-z"},
+ {"key":"raghu2019transfusion","q":"Transfusion: Understanding transfer learning for medical imaging","year":2019,"dblp":true},
+ {"key":"kornblith2019transfer","q":"Do better ImageNet models transfer better?","year":2019},
+ {"key":"buda2018imbalance","q":"A systematic study of the class imbalance problem in convolutional neural networks","year":2018,"doi":"10.1016/j.neunet.2018.07.011"},
+ {"key":"dodge2016quality","q":"Understanding how image quality affects deep neural networks","year":2016},
+ {"key":"lecun2015deep","q":"Deep learning","year":2015,"doi":"10.1038/nature14539"}
+]

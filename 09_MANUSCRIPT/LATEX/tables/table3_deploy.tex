@@ -1,0 +1,21 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccc@{}}
+\toprule
+Measure & EfficientNet-B0 & MobileNetV3-Large & ResNet-50 & VGG-16 \\
+\midrule
+Parameters (M) & 4.01 & 4.20 & 23.51 & 134.27 \\
+GMACs per image & 0.38 & 0.22 & 4.09 & 15.47 \\
+ONNX size fp32 / INT8 (MB) & 15.3 / 4.7 & 16.0 / 4.5 & 89.6 / 22.9 & 512.2 / 128.3 \\
+PyTorch fp32, 1T (ms) & 26.2 & 15.4 & 143.4 & 476.6 \\
+ORT fp32, 1T (ms) & 12.7 & 5.7 & 92.8 & 357.5 \\
+ORT INT8, 1T (ms) & 8.8 & 5.1 & 22.8 & 95.4 \\
+ORT fp32, 4T (ms) & 5.8 & 2.6 & 31.8 & 168.5 \\
+ORT INT8, 4T (ms) & 5.5 & 3.1 & 9.9 & 34.7 \\
+Peak mem. fp32 / INT8 (MB) & 211 / 190 & 201 / 183 & 373 / 205 & 1075 / 497 \\
+AUROC fp32 / INT8 & 0.740 / 0.543 & 0.804 / 0.669 & 0.809 / 0.714 & 0.814 / 0.813 \\
+\bottomrule
+\end{tabular*}
+
+\smallskip
+{\footnotesize Latency: median per image (batch 1, 224 $\times$ 224, preprocessing excluded) in ms on an Intel Core Ultra 9 185H laptop CPU; median of three repetitions of 100 timed runs; 1T/4T, one/four intra-op threads. ORT, ONNX Runtime 1.30. Peak memory, peak working set of the inference process (1 thread). INT8, static post-training quantisation (QDQ, MinMax calibration on 64 training images). AUROC: seed-0 models, five folds pooled.\par}

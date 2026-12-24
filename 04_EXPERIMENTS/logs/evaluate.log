@@ -1,0 +1,27 @@
+effb0 {'auroc': np.float64(0.74), 'auprc': np.float64(0.347), 'sens_05': np.float64(0.3), 'spec_05': np.float64(0.928), 'bacc_05': np.float64(0.614), 'sens_tri': np.float64(0.762), 'spec_tri': np.float64(0.595), 'bacc_tri': np.float64(0.678), 'brier': np.float64(0.122), 'ece': np.float64(0.079), 'brier_ts': np.float64(0.118), 'ece_ts': np.float64(0.064)}
+mnv3l {'auroc': np.float64(0.796), 'auprc': np.float64(0.438), 'sens_05': np.float64(0.138), 'spec_05': np.float64(0.984), 'bacc_05': np.float64(0.561), 'sens_tri': np.float64(0.815), 'spec_tri': np.float64(0.61), 'bacc_tri': np.float64(0.713), 'brier': np.float64(0.118), 'ece': np.float64(0.104), 'brier_ts': np.float64(0.103), 'ece_ts': np.float64(0.032)}
+r50 {'auroc': np.float64(0.789), 'auprc': np.float64(0.46), 'sens_05': np.float64(0.454), 'spec_05': np.float64(0.924), 'bacc_05': np.float64(0.689), 'sens_tri': np.float64(0.7), 'spec_tri': np.float64(0.697), 'bacc_tri': np.float64(0.699), 'brier': np.float64(0.118), 'ece': np.float64(0.083), 'brier_ts': np.float64(0.114), 'ece_ts': np.float64(0.083)}
+vgg16 {'auroc': np.float64(0.801), 'auprc': np.float64(0.487), 'sens_05': np.float64(0.554), 'spec_05': np.float64(0.882), 'bacc_05': np.float64(0.718), 'sens_tri': np.float64(0.823), 'spec_tri': np.float64(0.736), 'bacc_tri': np.float64(0.78), 'brier': np.float64(0.132), 'ece': np.float64(0.143), 'brier_ts': np.float64(0.124), 'ece_ts': np.float64(0.126)}
+     metric   arch reference  delta  ci_low  ci_high  ci90_low  p_raw  p_holm  noninferior_margin_0.05
+0     auroc  effb0     mnv3l -0.056  -0.111   -0.002    -0.102  0.040   0.111                      0.0
+1     auroc  effb0       r50 -0.049  -0.098    0.000    -0.089  0.051   0.111                      0.0
+2     auroc  effb0     vgg16 -0.061  -0.118   -0.003    -0.110  0.037   0.111                      0.0
+3   bacc_05  effb0     mnv3l  0.053   0.004    0.102     0.012  0.026   0.026                      NaN
+4   bacc_05  effb0       r50 -0.075  -0.128   -0.026    -0.118  0.005   0.010                      NaN
+5   bacc_05  effb0     vgg16 -0.104  -0.161   -0.049    -0.151  0.002   0.006                      NaN
+6  bacc_tri  effb0     mnv3l -0.034  -0.079    0.010    -0.071  0.128   0.256                      NaN
+7  bacc_tri  effb0       r50 -0.020  -0.068    0.030    -0.059  0.390   0.390                      NaN
+8  bacc_tri  effb0     vgg16 -0.101  -0.156   -0.047    -0.147  0.000   0.002                      NaN
+     arch  variant  auroc_torch_bf16  auroc_ort_fp32  auroc_int8  delta_auroc  delta_ci_low  delta_ci_high  bacc_ort_fp32  bacc_int8  sens_int8  spec_int8  agreement  mean_abs_prob_diff  max_abs_prob_diff
+0   effb0     int8             0.741           0.740       0.543       -0.197        -0.282         -0.103          0.617      0.546      0.185      0.908      0.850               0.194              0.779
+1   effb0  int8pct             0.741           0.740       0.566       -0.175        -0.245         -0.100          0.617      0.544      0.262      0.826      0.811               0.208              0.727
+2   effb0  int8dyn             0.741           0.740       0.466       -0.275        -0.391         -0.165          0.617      0.481      0.600      0.361      0.388               0.424              0.892
+3   mnv3l     int8             0.802           0.804       0.669       -0.135        -0.209         -0.067          0.538      0.558      0.138      0.978      0.956               0.076              0.932
+4   mnv3l  int8pct             0.802           0.804       0.712       -0.093        -0.150         -0.035          0.538      0.586      0.246      0.927      0.924               0.099              0.994
+5   mnv3l  int8dyn             0.802           0.804       0.721       -0.084        -0.135         -0.032          0.538      0.537      0.123      0.951      0.935               0.083              0.997
+6     r50     int8             0.811           0.809       0.714       -0.095        -0.150         -0.041          0.678      0.614      0.292      0.935      0.915               0.114              0.905
+7     r50  int8pct             0.811           0.809       0.782       -0.027        -0.071          0.009          0.678      0.677      0.400      0.954      0.979               0.037              0.888
+8     r50  int8dyn             0.811           0.809       0.759       -0.050        -0.105         -0.005          0.678      0.617      0.277      0.957      0.949               0.066              0.836
+9   vgg16     int8             0.814           0.814       0.813       -0.002        -0.005          0.001          0.725      0.734      0.631      0.837      0.991               0.005              0.045
+10  vgg16  int8pct             0.814           0.814       0.815        0.000        -0.002          0.003          0.725      0.742      0.646      0.837      0.993               0.006              0.050
+11  vgg16  int8dyn             0.814           0.814       0.812       -0.002        -0.005          0.001          0.725      0.723      0.615      0.832      0.988               0.006              0.056
